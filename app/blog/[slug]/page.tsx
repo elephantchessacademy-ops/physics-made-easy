@@ -1,3 +1,4 @@
+import { cache } from "react";
 import { getBlogPostBySlug, getRelatedBlogPostSummaries } from "@/app/actions/adminActions";
 import { notFound } from "next/navigation";
 import Link from "next/link";
@@ -16,6 +17,12 @@ import { buildBlogPostMetadata } from "@/lib/seo";
 import { getBlogPostSchema, getBreadcrumbSchema } from "@/config/seo-config";
 import BlogPostContent from "@/components/blog/BlogPostContent";
 
+export const revalidate = 3600;
+
+const getCachedBlogPost = cache(async (slug: string) => {
+  return getBlogPostBySlug(slug);
+});
+
 interface Props {
   params: {
     slug: string;
@@ -23,7 +30,7 @@ interface Props {
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const post = await getBlogPostBySlug(params.slug);
+  const post = await getCachedBlogPost(params.slug);
 
   if (!post) return { title: "Post Not Found" };
 
@@ -36,7 +43,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function BlogDetailPage({ params }: Props) {
-  const post = await getBlogPostBySlug(params.slug);
+  const post = await getCachedBlogPost(params.slug);
 
   if (!post) {
     notFound();

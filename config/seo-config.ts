@@ -613,6 +613,28 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     twitter: { card: "summary_large_image", image: "/images/epistemology-physics-teaching.jpg" },
   },
 
+  "/blog/scientific-epistemological-beliefs-self-efficacy-physics": {
+    title: "Epistemological Beliefs, Self-Efficacy & Physics Attitudes",
+    description: "Research insights from Kapucu & Bahçivan (2015): how beliefs about the source and justification of scientific knowledge build student confidence in Physics.",
+    keywords: [
+      "scientific epistemological beliefs physics",
+      "physics self efficacy students",
+      "attitudes toward physics research",
+      "kapucu bahcivan 2015 physics",
+      "conceptual physics tuition singapore",
+      "evidence based reasoning physics",
+      "mr chew physics blog",
+    ],
+    canonical: "https://www.makephysicseasy.com/blog/scientific-epistemological-beliefs-self-efficacy-physics",
+    ogImage: "/images/physics-epistemology-self-efficacy.jpg",
+    og: {
+      title: "Why Confidence in Physics Starts with How Students View Knowledge",
+      description: "A breakdown of Kapucu & Bahçivan (2015) on how epistemological beliefs shape Physics self-efficacy and student attitudes.",
+      image: "/images/physics-epistemology-self-efficacy.jpg",
+    },
+    twitter: { card: "summary_large_image", image: "/images/physics-epistemology-self-efficacy.jpg" },
+  },
+
   "/terms": {
     title: "Terms of Service | Physics Made Easy",
     description:
@@ -1207,6 +1229,7 @@ export const CRAWL_RULES = {
     "/ib-physics-tuition",
     "/blog/h2-physics-year-1-revision-solved-paper",
     "/blog/epistemological-considerations-in-teaching-physics",
+    "/blog/scientific-epistemological-beliefs-self-efficacy-physics",
   ],
   disallow: [
     "/admin",
@@ -1268,4 +1291,5 @@ export const SITEMAP_STATIC_PAGES: Array<{
   { path: "/ib-physics-tuition", changeFrequency: "weekly", priority: 0.9 },
   { path: "/blog/h2-physics-year-1-revision-solved-paper", changeFrequency: "weekly", priority: 0.8 },
   { path: "/blog/epistemological-considerations-in-teaching-physics", changeFrequency: "weekly", priority: 0.8 },
+  { path: "/blog/scientific-epistemological-beliefs-self-efficacy-physics", changeFrequency: "weekly", priority: 0.8 },
 ];

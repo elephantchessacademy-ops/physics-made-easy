@@ -839,6 +839,61 @@ export const STATIC_BLOG_POSTS: StaticBlogPost[] = [
         <li><strong>Reinforce real achievement:</strong> Help students see directly how stronger conceptual reasoning translates into faster, cleaner exam execution.</li>
       </ol>
     </div>
+  </div>
+
+  <!-- SECTION 6: ACTUAL LESSON EXAMPLE -->
+  <div className="space-y-4">
+    <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight border-b pb-3">
+      6. In an Actual Lesson: Memorisation vs. Conceptual Reasoning
+    </h2>
+    <p className="text-slate-700 leading-relaxed">
+      To see how this philosophy works in a real Physics Made Easy lesson—and why it helps students who memorise well but stumble on unfamiliar exam questions—consider a classic question from Kinematics &amp; Dynamics:
+    </p>
+
+    <div className="bg-slate-900 text-white p-6 rounded-2xl border border-teal-500/30 shadow-lg space-y-2">
+      <span className="inline-block px-2.5 py-1 bg-teal-500/20 text-teal-300 border border-teal-400/30 rounded text-xs font-bold uppercase tracking-wider">
+        Classroom Question
+      </span>
+      <p className="text-lg sm:text-xl font-bold text-white m-0">
+        “Why does a heavier object not necessarily fall faster than a lighter object?”
+      </p>
+    </div>
+
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-5 my-6">
+      <div className="p-6 bg-red-50/70 border border-red-200 rounded-2xl space-y-3">
+        <span className="inline-block px-2.5 py-1 bg-red-100 text-red-800 text-xs font-bold rounded">
+          Formula-Memorisation Approach
+        </span>
+        <p className="text-sm text-slate-700 leading-relaxed">
+          A student who relies on rote memorisation simply recalls isolated equations:
+        </p>
+        <div className="bg-white p-3 rounded-xl border border-red-200 font-mono text-sm text-slate-800 text-center font-semibold">
+          F = ma &nbsp;&nbsp;and&nbsp;&nbsp; W = mg
+        </div>
+        <p className="text-sm text-slate-600 leading-relaxed m-0">
+          When asked to <em>explain</em> the phenomenon in words—or when an exam question changes the scenario (e.g., dropping two spheres of different masses in a vacuum vs. in air)—they get stuck, because substituting numbers does not tell them <em>why</em> the acceleration is unchanged.
+        </p>
+      </div>
+
+      <div className="p-6 bg-teal-50/70 border border-teal-200 rounded-2xl space-y-3">
+        <span className="inline-block px-2.5 py-1 bg-teal-100 text-teal-800 text-xs font-bold rounded">
+          Conceptual &amp; Evidence-Based Reasoning
+        </span>
+        <p className="text-sm text-slate-700 leading-relaxed">
+          A student trained to justify knowledge reasons step by step from first principles:
+        </p>
+        <ol className="text-sm text-slate-700 space-y-1.5 list-decimal pl-5">
+          <li>Gravitational force (weight) increases proportionally with mass (<em>W = mg</em>).</li>
+          <li>In the absence of air resistance, gravitational force is the <strong>only resultant force</strong> acting on the falling object.</li>
+          <li>Because both the pulling force (weight) and the object’s inertia (mass) increase in the exact same proportion, the ratio <em>a = F<sub>net</sub> / m = mg / m = g</em> cancels out mass.</li>
+          <li>Therefore, acceleration remains constant at approximately <strong><em>g</em> &approx; 9.81 m s<sup>&minus;2</sup></strong> regardless of how heavy the object is.</li>
+        </ol>
+      </div>
+    </div>
+
+    <p className="text-slate-700 leading-relaxed">
+      Notice what happens next when an examiner adds a twist—such as introducing air resistance or asking why a crumpled paper falls faster than a flat sheet of the same mass: the student who understands <em>resultant force vs. inertia</em> adapts immediately, instead of searching their memory for a formula that doesn't exist.
+    </p>
 
     <p className="text-xs text-slate-500 pt-2">
       <strong>Reference:</strong> Kapucu, S., &amp; Bahçivan, E. (2015). High school students’ scientific epistemological beliefs, self-efficacy in learning physics and attitudes toward physics: a structural equation model. <em>Research in Science &amp; Technological Education</em>, 33(2), 252–267.

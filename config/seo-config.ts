@@ -635,6 +635,27 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     twitter: { card: "summary_large_image", image: "/images/physics-epistemology-self-efficacy.jpg" },
   },
 
+  "/blog/physics-classroom-learning-environment-perception-achievement": {
+    title: "Classroom Environment & Physics Achievement (Adeyemo, 2011)",
+    description: "How teachers' and students' perceptions of the Physics classroom learning environment and practical facilities shape academic achievement.",
+    keywords: [
+      "physics classroom learning environment",
+      "teacher student perception physics achievement",
+      "adeyemo 2011 physics education",
+      "practical physics learning environment",
+      "physics tuition environment singapore",
+      "mr chew physics blog",
+    ],
+    canonical: "https://www.makephysicseasy.com/blog/physics-classroom-learning-environment-perception-achievement",
+    ogImage: "/images/physics-classroom-environment.jpg",
+    og: {
+      title: "How Classroom Environment & Teacher-Student Perceptions Shape Physics Achievement",
+      description: "Insights from Sunday A. Adeyemo (2011) on why supportive classroom environments and practical resources drive Physics achievement.",
+      image: "/images/physics-classroom-environment.jpg",
+    },
+    twitter: { card: "summary_large_image", image: "/images/physics-classroom-environment.jpg" },
+  },
+
   "/terms": {
     title: "Terms of Service | Physics Made Easy",
     description:
@@ -1230,6 +1251,7 @@ export const CRAWL_RULES = {
     "/blog/h2-physics-year-1-revision-solved-paper",
     "/blog/epistemological-considerations-in-teaching-physics",
     "/blog/scientific-epistemological-beliefs-self-efficacy-physics",
+    "/blog/physics-classroom-learning-environment-perception-achievement",
   ],
   disallow: [
     "/admin",
@@ -1292,4 +1314,5 @@ export const SITEMAP_STATIC_PAGES: Array<{
   { path: "/blog/h2-physics-year-1-revision-solved-paper", changeFrequency: "weekly", priority: 0.8 },
   { path: "/blog/epistemological-considerations-in-teaching-physics", changeFrequency: "weekly", priority: 0.8 },
   { path: "/blog/scientific-epistemological-beliefs-self-efficacy-physics", changeFrequency: "weekly", priority: 0.8 },
+  { path: "/blog/physics-classroom-learning-environment-perception-achievement", changeFrequency: "weekly", priority: 0.8 },
 ];

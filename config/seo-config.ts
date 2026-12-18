@@ -144,8 +144,8 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/about": {
-    title: "About Mr. Chew | Ex-MOE Scholar Physics Tutor Singapore",
-    description: "Ex-MOE PSC Scholar, current NTU physics instructor & IB-certified M.Ed. educator. Discover Mr. Chew's 20-year track record transforming student physics grades.",
+    title: "About Mr Chew | Ex-MOE Physics Tutor Singapore | Physics Made Easy",
+    description: "Ex-MOE scholar and NIE-trained Physics tutor with 20+ years' experience. O-Level, H2, IB & IGCSE Physics tuition in Toa Payoh. Book a free trial.",
     keywords: [
       "Mr Chew Kok Mun physics tutor",
       "NTU physics tutor singapore",
@@ -720,13 +720,6 @@ export const ORGANIZATION_SCHEMA: Record<string, unknown> = {
   priceRange: "$$",
   currenciesAccepted: "SGD",
   paymentAccepted: "Cash, Bank Transfer",
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "4.9",
-    reviewCount: "48",
-    bestRating: "5",
-    worstRating: "1",
-  },
   // Matches the page address shown on the website
   address: {
     "@type": "PostalAddress",
@@ -1011,61 +1004,6 @@ export function getCourseSchema(course: {
             availability: "https://schema.org/InStock",
           },
     },
-  };
-}
-
-export function getAggregateRatingSchema(): Record<string, unknown> {
-  return {
-    "@context": "https://schema.org",
-    "@type": "EducationalOrganization",
-    "@id": "https://www.makephysicseasy.com/#organization",
-    name: SITE_CONFIG.name,
-    url: SITE_CONFIG.domain,
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "4.9",
-      reviewCount: "48",
-      bestRating: "5",
-      worstRating: "1",
-    },
-  };
-}
-
-export function getPersonSchema(): Record<string, unknown> {
-  return {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    name: "Mr. Chew Kok Mun",
-    alternateName: "Cornelius Chew",
-    jobTitle: "Lead Physics Instructor, NTU Physics Faculty & Founder",
-    url: `${SITE_CONFIG.domain}/about`,
-    worksFor: [
-      {
-        "@type": "EducationalOrganization",
-        name: "Physics Made Easy",
-        url: SITE_CONFIG.domain,
-      },
-      {
-        "@type": "CollegeOrUniversity",
-        name: "Nanyang Technological University",
-        alternateName: "NTU",
-        url: "https://www.ntu.edu.sg",
-      },
-    ],
-    alumniOf: [
-      "University of the People (M.Ed., IB-Certified)",
-      "National University of Singapore (NUS)",
-      "National Institute of Education (NIE Singapore)",
-      "Edinburgh Business School / Heriot-Watt University",
-    ],
-    knowsAbout: [
-      "GCE O-Level Physics (6091)",
-      "A-Level H2 Physics (9478 / 9749)",
-      "IB HL/SL Physics",
-      "AEIS Mathematics",
-      "Multiple Intelligences Theory",
-      "FIDE Chess Strategy",
-    ],
   };
 }
 export function getFAQSchema(

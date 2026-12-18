@@ -75,8 +75,6 @@ export interface PageSeoEntry {
 
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
   "/": {
-    // Previous title "Physics Made Easy Academy" = 25 chars → too short.
-    // New title targets 52 chars and leads with the primary keyword phrase.
     title: "Physics Tuition Singapore [95% A/B] | Ex-MOE Scholar Mr. Chew",
     description: "95% A/B distinction track record. Ex-MOE scholar Mr. Chew coaches O-Level, A-Level H2 & IB Physics in Toa Payoh & Online. Book your trial lesson today!",
     keywords: [

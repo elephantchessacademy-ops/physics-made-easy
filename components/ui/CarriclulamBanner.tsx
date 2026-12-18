@@ -37,8 +37,8 @@ const Curriculum: React.FC = () => {
 
       {/* --- Main Content --- */}
       <div className="container mx-auto px-6 md:px-12 relative z-10 pb-32 pt-8">
-        <h1 className="text-4xl md:text-5xl font-extrabold text-[#1a1a4b] mb-4">
-          Curriculum
+        <h1 className="text-3xl md:text-5xl font-extrabold text-[#1a1a4b] mb-4 max-w-4xl mx-auto">
+          Structured Physics &amp; Maths Curriculum (O-Level, A-Level, IB &amp; AEIS)
         </h1>
 
         <nav className="flex items-center text-base md:text-lg font-medium">

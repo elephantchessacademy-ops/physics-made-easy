@@ -12,9 +12,9 @@ interface PageBannerProps {
 }
 
 const BlogBanner: React.FC<PageBannerProps> = ({
-  title = "Blog",
-  highlight = "Insights",
-  description = "Latest articles on Physics, Chess, and Academic Excellence.",
+  title = "Physics & Maths Exam Guides,",
+  highlight = "Answering Techniques & Study Tips",
+  description = "Concept breakdowns, solved papers, and exam answering strategies by ex-MOE scholar Mr. Chew Kok Mun.",
   currentPage = "Blog"
 }) => {
   return (

@@ -158,11 +158,11 @@ export default function MultipleIntelligencesPage() {
           <motion.h1 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-4xl md:text-6xl font-black text-white mb-6 tracking-tight leading-tight"
+            className="text-3xl md:text-5xl font-black text-white mb-6 tracking-tight leading-tight"
           >
-            Unlocking Human Potential <br/>
+            Multiple Intelligences Theory in{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-indigo-400">
-              Through Multiple Intelligences
+              Physics &amp; Maths Tuition
             </span>
           </motion.h1>
           

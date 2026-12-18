@@ -106,10 +106,10 @@ export default function ScienceUnderstandingPage() {
              <BookA size={14} />
              <span>Decoding Science</span>
           </div>
-          <h1 className="text-4xl md:text-6xl font-black text-white mb-6 tracking-tight">
-            Science is a <br/>
+          <h1 className="text-3xl md:text-5xl font-black text-white mb-6 tracking-tight leading-tight">
+            The Science Behind Effective{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-indigo-400">
-              Foreign Language.
+              Physics Learning
             </span>
           </h1>
           <p className="text-slate-400 max-w-3xl mx-auto text-lg leading-relaxed mb-8">

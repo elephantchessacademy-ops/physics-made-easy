@@ -160,9 +160,12 @@ export default function TestimonialsPage() {
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-4xl md:text-6xl font-black text-slate-900 mb-6 tracking-tight relative"
+            className="text-3xl md:text-5xl font-black text-slate-900 mb-6 tracking-tight relative leading-tight"
           >
-            Real Student <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-600 to-indigo-600">Results</span>
+            Verified Parent &amp;{" "}
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-600 to-indigo-600">
+              Student Testimonials
+            </span>
             {/* Decorative Underline */}
             <svg className="absolute w-32 h-3 -bottom-2 left-1/2 -translate-x-1/2 text-cyan-400 opacity-50" viewBox="0 0 100 10" preserveAspectRatio="none">
               <path d="M0 5 Q 25 10 50 5 T 100 5" stroke="currentColor" strokeWidth="4" fill="none" />

@@ -80,9 +80,9 @@ export default function GallerySection() {
             <Filter className="w-3.5 h-3.5 text-teal-600" />
             <span className="text-xs font-bold text-slate-600 uppercase tracking-widest">Gallery</span>
           </div>
-          <h1 className="text-4xl md:text-5xl font-black text-slate-900 mb-6 tracking-tight">
+          <h2 className="text-4xl md:text-5xl font-black text-slate-900 mb-6 tracking-tight">
             Our Learning <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-600 to-indigo-600">Moments</span>
-          </h1>
+          </h2>
         </div>
 
         {/* Filter Tabs */}

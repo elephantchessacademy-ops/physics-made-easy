@@ -16,7 +16,15 @@ import {
 } from "lucide-react";
 import BlogBanner from "@/components/ui/blogBanner";
 
-const categories = ["All", "Physics", "Chess & Logic", "Study Tips", "Career Skills"];
+const categories = [
+  "All",
+  "Physics",
+  "Physics Education Research",
+  "Teaching Philosophy",
+  "Chess & Logic",
+  "Study Tips",
+  "Career Skills",
+];
 
 interface BlogListClientProps {
   initialPosts: any[];

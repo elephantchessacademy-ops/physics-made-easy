@@ -107,9 +107,14 @@ export default function HeroSection() {
 
             {/* Main Headline - SEO Optimized with Keywords */}
             <motion.div variants={itemVariants} className="space-y-4">
-              <h1 className="text-4xl sm:text-5xl md:text-6xl xl:text-5xl leading-[1.05] font-black text-slate-900 tracking-tight">
-                Online & Physical <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-600 to-indigo-600">Physics & AEIS Maths Tuition</span> <br className="hidden sm:block" />
-                | <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-purple-600">O-Level, A-Level & IB</span>
+              <h1 className="text-4xl sm:text-5xl md:text-6xl xl:text-5xl leading-[1.08] font-black text-slate-900 tracking-tight">
+                O-Level, A-Level H2 &amp; IB{" "}
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-600 to-indigo-600">
+                  Physics Tuition in Singapore
+                </span>{" "}
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-purple-600">
+                  (Toa Payoh &amp; Online)
+                </span>
               </h1>
               <h2 className="text-lg sm:text-xl md:text-2xl font-semibold text-slate-700 max-w-2xl mx-auto lg:mx-0">
                 Physics & Mathematics Tuition Built on <span className="text-indigo-600 italic">Multiple Intelligences</span> Theory

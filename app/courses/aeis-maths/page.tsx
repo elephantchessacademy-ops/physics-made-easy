@@ -72,6 +72,10 @@ export default function AEISMathsPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
 
       {/* --- HERO SECTION --- */}
       <section className="relative bg-slate-900 text-white overflow-hidden pt-28 pb-20 md:pt-36 md:pb-28">
@@ -93,10 +97,10 @@ export default function AEISMathsPage() {
                 <span>New International Offering</span>
               </div>
 
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight tracking-tight text-white">
-                AEIS Mathematics <br className="hidden sm:block" />
+              <h1 className="text-3xl sm:text-5xl lg:text-5xl font-black leading-tight tracking-tight text-white">
+                AEIS Maths Tuition in Singapore{" "}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-400 via-emerald-300 to-indigo-300">
-                  Preparation Programme
+                  for International Students
                 </span>
               </h1>
 

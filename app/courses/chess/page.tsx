@@ -20,7 +20,7 @@ import {
   Atom,
   Target
 } from "lucide-react";
-import { getCourseSchema } from "@/config/seo-config";
+import { getCourseSchema, getFAQSchema, getBreadcrumbSchema } from "@/config/seo-config";
 import ChessClassroomSection from "@/components/chess-classroom";
 import ChessRealLifeSkills from "@/components/chess-real-life-skills";
 
@@ -73,11 +73,26 @@ export default function ChessCoursePage() {
     priceCurrency: "SGD"
   });
 
+  const faqSchema = getFAQSchema(faqs);
+  const breadcrumbSchema = getBreadcrumbSchema([
+    { name: "Home", url: "/" },
+    { name: "Courses", url: "/courses" },
+    { name: "Chess Coaching", url: "/courses/chess" },
+  ]);
+
   return (
     <main className="bg-slate-50 min-h-screen font-sans pb-20">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
 
       {/* Hero Section */}
@@ -118,9 +133,12 @@ export default function ChessCoursePage() {
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-3xl sm:text-5xl lg:text-6xl font-black text-slate-900 mb-4 sm:mb-6 tracking-tight relative"
+            className="text-3xl sm:text-5xl lg:text-5xl font-black text-slate-900 mb-4 sm:mb-6 tracking-tight relative leading-tight"
           >
-            Chess <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-600 to-indigo-600">Coaching</span>
+            Strategic Chess Coaching for{" "}
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-600 to-indigo-600">
+              Kids &amp; Teens in Singapore
+            </span>
             {/* Decorative Underline */}
             <svg className="absolute w-24 sm:w-32 h-2 sm:h-3 -bottom-2 left-1/2 -translate-x-1/2 text-amber-400 opacity-50" viewBox="0 0 100 10" preserveAspectRatio="none">
                <path d="M0 5 Q 25 10 50 5 T 100 5" stroke="currentColor" strokeWidth="4" fill="none" />

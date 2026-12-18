@@ -284,6 +284,44 @@ export default function CoursesPage() {
           </div>
         )}
 
+        {/* --- Quick Programme Comparison Grid --- */}
+        <section className="mt-16 bg-white rounded-[2rem] p-8 md:p-10 border border-slate-200 shadow-sm space-y-6">
+          <div className="text-center max-w-2xl mx-auto">
+            <h2 className="text-2xl md:text-3xl font-black text-slate-900">
+              Compare All Physics &amp; AEIS Maths Programmes
+            </h2>
+            <p className="text-slate-600 text-sm mt-2">
+              Small-group classes (max 6 students) in Toa Payoh Central and Live Online, plus 1-to-1 coaching.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {[
+              { title: "O-Level Pure Physics (6091)", size: "Max 6 students · Sec 3 & 4", desc: "95% A1/A2 track record with concept-first Paper 1, 2 & practical mastery.", href: "/o-level-pure-physics-tuition" },
+              { title: "A-Level H2 Physics (9478)", size: "Max 6 students · JC1 & JC2", desc: "92% A/B results covering Kinematics, Fields, EM & Quantum Physics.", href: "/jc-h2-physics-tuition" },
+              { title: "JC H1 Physics", size: "Small group · JC1 & JC2", desc: "Streamlined concept clarity and exam phrasing for H1 Physics students.", href: "/h1-physics-tuition" },
+              { title: "IB Physics (HL & SL)", size: "Small group & 1-to-1 · Year 5–6", desc: "Grade 7 exam strategies plus step-by-step Internal Assessment (IA) guidance.", href: "/ib-physics-tuition" },
+              { title: "O-Level Combined Science (Physics)", size: "Max 6 students · Sec 3 & 4", desc: "Turn Physics from your weakest section into a consistent A1/A2 scorer.", href: "/o-level-combined-science-tuition" },
+              { title: "AEIS Maths Preparation", size: "Small group & 1-to-1 · P2–5, S1–3", desc: "MOE heuristics, algebra & IQ problem-solving for international students.", href: "/courses/aeis-maths" },
+            ].map((prog) => (
+              <div key={prog.href} className="p-6 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between gap-4 hover:border-teal-500 transition-colors">
+                <div>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-teal-700">{prog.size}</span>
+                  <h3 className="text-lg font-black text-slate-900 mt-1">{prog.title}</h3>
+                  <p className="text-sm text-slate-600 mt-2 leading-relaxed">{prog.desc}</p>
+                </div>
+                <div className="flex items-center justify-between pt-2 border-t border-slate-200/80 text-xs font-bold">
+                  <Link href={prog.href} className="text-teal-700 hover:underline">
+                    View Programme &rarr;
+                  </Link>
+                  <Link href="/contact" className="text-indigo-700 hover:underline">
+                    Book Trial
+                  </Link>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+
         {/* --- Trial Class CTA --- */}
         <div className="mt-20 bg-slate-900 rounded-[2.5rem] p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-12 relative overflow-hidden">
            {/* Background Decorations */}

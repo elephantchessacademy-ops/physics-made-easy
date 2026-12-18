@@ -12,9 +12,9 @@ interface PageBannerProps {
 }
 
 const PageBanner: React.FC<PageBannerProps> = ({
-  title = "Contact",
-  highlight = "Us",
-  description = "Have questions about Physics or Chess? We're here to help.",
+  title = "Book Your Free Physics Trial Lesson",
+  highlight = "in Toa Payoh or Online",
+  description = "Just 3 minutes from Toa Payoh MRT (185 Toa Payoh Central #02-342) or Live Online via Zoom. WhatsApp +65 9727 7419.",
   currentPage = "Contact"
 }) => {
   return (

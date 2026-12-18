@@ -21,7 +21,7 @@ import {
   Atom,
   Target
 } from "lucide-react";
-import { getCourseSchema } from "@/config/seo-config";
+import { getCourseSchema, getFAQSchema, getBreadcrumbSchema } from "@/config/seo-config";
 
 const phases = [
   {
@@ -80,11 +80,26 @@ export default function SkillsCoursePage() {
     priceCurrency: "SGD"
   });
 
+  const faqSchema = getFAQSchema(faqs);
+  const breadcrumbSchema = getBreadcrumbSchema([
+    { name: "Home", url: "/" },
+    { name: "Courses", url: "/courses" },
+    { name: "Study & STEM Skills", url: "/courses/skills" },
+  ]);
+
   return (
     <main className="bg-slate-50 min-h-screen font-sans pb-20">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
 
       {/* Hero Section */}
@@ -125,9 +140,12 @@ export default function SkillsCoursePage() {
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-4xl md:text-6xl font-black text-slate-900 mb-6 tracking-tight relative"
+            className="text-3xl md:text-5xl font-black text-slate-900 mb-6 tracking-tight relative leading-tight"
           >
-            STEM Skills <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-teal-600">Mentorship</span>
+            Critical Thinking, Study Skills &amp;{" "}
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-teal-600">
+              Exam Mastery Coaching
+            </span>
             {/* Decorative Underline */}
             <svg className="absolute w-32 h-3 -bottom-2 left-1/2 -translate-x-1/2 text-indigo-400 opacity-50" viewBox="0 0 100 10" preserveAspectRatio="none">
                <path d="M0 5 Q 25 10 50 5 T 100 5" stroke="currentColor" strokeWidth="4" fill="none" />

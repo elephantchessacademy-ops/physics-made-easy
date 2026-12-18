@@ -21,7 +21,7 @@ import {
   Atom,
   Target
 } from "lucide-react";
-import { getCourseSchema } from "@/config/seo-config";
+import { getCourseSchema, getFAQSchema, getBreadcrumbSchema } from "@/config/seo-config";
 
 const syllabus = [
   { topic: "Measurements and Kinematics", desc: "Distance, displacement, velocity, acceleration. We spend more time here because a shaky foundation causes problems all the way to A-Levels." },
@@ -84,11 +84,26 @@ export default function OLevelCoursePage() {
     priceCurrency: "SGD"
   });
 
+  const faqSchema = getFAQSchema(faqs);
+  const breadcrumbSchema = getBreadcrumbSchema([
+    { name: "Home", url: "/" },
+    { name: "Courses", url: "/courses" },
+    { name: "O-Level Physics", url: "/courses/o-level" },
+  ]);
+
   return (
     <main className="bg-slate-50 min-h-screen font-sans pb-20">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
 
       {/* Hero Section */}
@@ -129,9 +144,12 @@ export default function OLevelCoursePage() {
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-4xl md:text-6xl font-black text-slate-900 mb-6 tracking-tight relative"
+            className="text-3xl md:text-5xl font-black text-slate-900 mb-6 tracking-tight relative leading-tight"
           >
-            O-Level Physics <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-600 to-indigo-600">Tuition</span>
+            O-Level Physics Tuition in Singapore{" "}
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-600 to-indigo-600">
+              (6091 Syllabus | Toa Payoh &amp; Online)
+            </span>
             {/* Decorative Underline */}
             <svg className="absolute w-32 h-3 -bottom-2 left-1/2 -translate-x-1/2 text-teal-400 opacity-50" viewBox="0 0 100 10" preserveAspectRatio="none">
                <path d="M0 5 Q 25 10 50 5 T 100 5" stroke="currentColor" strokeWidth="4" fill="none" />
@@ -266,6 +284,69 @@ export default function OLevelCoursePage() {
             >
               Read More Student Testimonials <ArrowRight size={16} />
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* SEAB 6091 Syllabus Table & Common Mistakes */}
+      <section className="py-16 bg-white border-t border-slate-100">
+        <div className="container mx-auto px-4 md:px-8 max-w-5xl space-y-12">
+          <div className="space-y-4">
+            <h2 className="text-3xl font-black text-slate-900">SEAB 6091 O-Level Physics Syllabus Breakdown</h2>
+            <p className="text-slate-600 text-sm md:text-base leading-relaxed">
+              Our Sec 3 and Sec 4 curriculum systematically covers every theme in the Singapore-Cambridge GCE O-Level Physics (6091) syllabus—ensuring students master both conceptual explanations for Paper 2 and fast elimination techniques for Paper 1 MCQs.
+            </p>
+            <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
+              <table className="w-full text-left text-sm border-collapse bg-white">
+                <thead className="bg-slate-900 text-white">
+                  <tr>
+                    <th className="p-4 font-bold">Level &amp; Theme</th>
+                    <th className="p-4 font-bold">Core Topics Covered</th>
+                    <th className="p-4 font-bold">Key Exam Focus</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-200 text-slate-700">
+                  <tr>
+                    <td className="p-4 font-bold text-slate-900">Sec 3: Measurement &amp; Mechanics</td>
+                    <td className="p-4">Physical Quantities, Kinematics, Dynamics, Mass/Weight/Density, Turning Effects of Forces, Pressure, Work/Energy/Power</td>
+                    <td className="p-4">Free-body diagrams, gradient/area under v-t graphs, Principle of Moments, conservation of energy</td>
+                  </tr>
+                  <tr>
+                    <td className="p-4 font-bold text-slate-900">Sec 3: Thermal &amp; Waves</td>
+                    <td className="p-4">Kinetic Model of Matter, Thermal Properties (Specific Heat Capacity, Latent Heat), General Wave Properties, Light, Electromagnetic Spectrum, Sound</td>
+                    <td className="p-4">Microscopic explanations using molecular motion, ray diagrams, refractive index &amp; total internal reflection</td>
+                  </tr>
+                  <tr>
+                    <td className="p-4 font-bold text-slate-900">Sec 4: Electricity &amp; Magnetism</td>
+                    <td className="p-4">Static Electricity, Current of Electricity, D.C. Circuits, Practical Electricity, Magnetism, Electromagnetism, Electromagnetic Induction, Radioactivity</td>
+                    <td className="p-4">Potential divider circuits, Fleming&apos;s Left/Right-Hand Rules, Lenz&apos;s Law phrasing, half-life &amp; nuclear equations</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+              <h3 className="text-xl font-black text-slate-900">Common O-Level Physics Exam Mistakes We Fix</h3>
+              <ul className="list-disc pl-5 space-y-2 text-sm text-slate-600 leading-relaxed">
+                <li><strong>Confusing mass and weight</strong> or forgetting to convert grams/cm to SI base units (kg, m, s) before substituting into formulas.</li>
+                <li><strong>Incomplete explanation phrasing</strong> in Paper 2 (for instance, omitting &ldquo;rate of change of magnetic flux linkage&rdquo; in EM Induction or &ldquo;no resultant force&rdquo; in Newton&apos;s First Law).</li>
+                <li><strong>Graph &amp; Paper 3 Practical errors:</strong> Choosing awkward scales, failing to draw a balanced best-fit line, or calculating gradients from data table points instead of widely separated points on the line.</li>
+              </ul>
+            </div>
+
+            <div className="p-6 rounded-2xl bg-teal-50/70 border border-teal-200 space-y-3">
+              <h3 className="text-xl font-black text-slate-900">Toa Payoh MRT Directions &amp; Online Option</h3>
+              <p className="text-sm text-slate-700 leading-relaxed">
+                Our main centre is at <strong>185 Toa Payoh Central, Lift E, Blk, Toa Payoh Central, #02-342, Singapore 310185</strong>—just a 3-minute sheltered walk from <strong>Toa Payoh MRT Station (NS19)</strong> via Exit B/C past the HDB Hub plaza. Wednesday sessions run at <strong>186 Toa Payoh Central, Lobby H #02-430</strong>, with overflow small-group classes at Braddell Studio (near Braddell MRT) and live interactive online lessons for students anywhere in Singapore.
+              </p>
+              <div className="flex flex-wrap gap-3 pt-1 text-xs font-bold">
+                <Link href="/o-level-pure-physics-tuition" className="text-teal-800 hover:underline">Pure Physics Details &rarr;</Link>
+                <Link href="/o-level-combined-science-tuition" className="text-indigo-700 hover:underline">Combined Science Physics &rarr;</Link>
+                <Link href="/study" className="text-slate-800 hover:underline">Free O-Level Notes PDF &rarr;</Link>
+              </div>
+            </div>
           </div>
         </div>
       </section>

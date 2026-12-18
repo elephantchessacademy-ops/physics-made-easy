@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
+import Link from "next/link";
 import { 
   Youtube, 
   FileText, 
@@ -242,6 +243,120 @@ export default function StudyMaterialsPage() {
             )}
           </div>
         )}
+
+        {/* --- Structured Syllabus Study Guide (SEO & Level Navigation) --- */}
+        <section className="mt-20 bg-white rounded-[2rem] p-8 md:p-12 border border-slate-200 shadow-sm space-y-10">
+          <div className="max-w-3xl">
+            <span className="inline-block px-3 py-1 rounded-full bg-teal-50 text-teal-700 text-xs font-bold uppercase tracking-widest mb-3 border border-teal-200">
+              Curated by Ex-MOE PSC Scholar Mr. Chew
+            </span>
+            <p className="text-slate-600 text-base md:text-lg leading-relaxed">
+              Every study guide, formula summary sheet, and worked solution in our library is built around{" "}
+              <strong>first-principles understanding</strong> rather than blind memorisation. Explore our level-specific notes below to strengthen your conceptual foundations before major school tests and national examinations.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+              <h2 className="text-xl font-black text-slate-900">
+                O-Level Physics (6091) Notes &amp; Formula Sheets
+              </h2>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                Designed for Secondary 3 and Secondary 4 Pure Physics and Combined Science students, our O-Level notes break down Kinematics, Dynamics, Thermal Physics, Waves, Light, and Electromagnetism using clear visual diagrams and step-by-step answering templates. Instead of memorising disconnected equations, you learn why each law applies and how to avoid common SEAB Paper 1 and Paper 2 marking traps.
+              </p>
+              <div className="flex flex-wrap gap-3 pt-2 text-xs font-bold">
+                <Link href="/courses/o-level" className="text-teal-700 hover:underline">
+                  O-Level Physics Course &rarr;
+                </Link>
+                <Link href="/o-level-pure-physics-tuition" className="text-indigo-700 hover:underline">
+                  Pure Physics Tuition &rarr;
+                </Link>
+                <Link href="/o-level-combined-science-tuition" className="text-slate-700 hover:underline">
+                  Combined Science Physics &rarr;
+                </Link>
+              </div>
+            </div>
+
+            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+              <h2 className="text-xl font-black text-slate-900">
+                A-Level H2 Physics (9478 / 9749) Worked Solutions
+              </h2>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                Junior College Physics requires a sharp jump in mathematical rigour, uncertainty propagation, and multi-topic synthesis. Our JC1 and JC2 revision packs cover Measurement, Circular Motion, Gravitational and Electric Fields, Electromagnetic Induction, and Quantum Physics—complete with full worked solutions showing exact phrasing and derivation steps expected by Cambridge examiners.
+              </p>
+              <div className="flex flex-wrap gap-3 pt-2 text-xs font-bold">
+                <Link href="/blog/h2-physics-year-1-revision-solved-paper" className="text-teal-700 hover:underline">
+                  H2 Year 1 Solved Paper PDF &rarr;
+                </Link>
+                <Link href="/jc-h2-physics-tuition" className="text-indigo-700 hover:underline">
+                  JC H2 Physics Tuition &rarr;
+                </Link>
+                <Link href="/h1-physics-tuition" className="text-slate-700 hover:underline">
+                  H1 Physics Tuition &rarr;
+                </Link>
+              </div>
+            </div>
+
+            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+              <h2 className="text-xl font-black text-slate-900">
+                IB Physics (HL &amp; SL) Study Guides &amp; IA Checklists
+              </h2>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                Tailored for International Baccalaureate Diploma students aiming for Grade 6 or 7, these guides clarify IB command terms, data-based Paper 1B/Paper 2 analysis, and Internal Assessment (IA) methodology. Learn how to structure research questions, propagate experimental uncertainties accurately, and connect HL extension topics like Wave Phenomena and Quantum Mechanics back to core principles.
+              </p>
+              <div className="flex flex-wrap gap-3 pt-2 text-xs font-bold">
+                <Link href="/courses/ib-physics" className="text-teal-700 hover:underline">
+                  IB Physics Programme &rarr;
+                </Link>
+                <Link href="/ib-physics-tuition" className="text-indigo-700 hover:underline">
+                  IB HL &amp; SL Tuition &rarr;
+                </Link>
+              </div>
+            </div>
+
+            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+              <h2 className="text-xl font-black text-slate-900">
+                AEIS Mathematics Practice &amp; Problem-Solving Guides
+              </h2>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                Preparing for Singapore government school admission through the AEIS examination? Our AEIS Mathematics resources train international students in Primary 2–5 and Secondary 1–3 on MOE heuristics, model drawing, algebraic reasoning, and IQ-style pattern recognition under timed exam conditions.
+              </p>
+              <div className="flex flex-wrap gap-3 pt-2 text-xs font-bold">
+                <Link href="/courses/aeis-maths" className="text-teal-700 hover:underline">
+                  AEIS Maths Preparation &rarr;
+                </Link>
+                <Link href="/resources" className="text-indigo-700 hover:underline">
+                  More Revision Resources &rarr;
+                </Link>
+              </div>
+            </div>
+          </div>
+
+          <div className="p-6 md:p-8 rounded-2xl bg-gradient-to-r from-slate-900 to-teal-950 text-white flex flex-col md:flex-row items-center justify-between gap-6">
+            <div>
+              <h3 className="text-xl font-black text-white">Need Help Applying These Notes to Exam Questions?</h3>
+              <p className="text-slate-300 text-sm mt-1">
+                Book a trial lesson with Mr. Chew in Toa Payoh or Live Online to diagnose weak topics and build exam confidence.
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-3 shrink-0">
+              <Link
+                href="/contact"
+                className="px-6 py-3 rounded-xl bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold text-sm transition-all"
+              >
+                Book a Trial Lesson
+              </Link>
+              <a
+                href="https://wa.me/6597277419"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-sm transition-all"
+              >
+                WhatsApp +65 9727 7419
+              </a>
+            </div>
+          </div>
+        </section>
 
       </div>
     </main>

@@ -20,7 +20,7 @@ import {
   Atom,
   Target
 } from "lucide-react";
-import { getCourseSchema } from "@/config/seo-config";
+import { getCourseSchema, getFAQSchema, getBreadcrumbSchema } from "@/config/seo-config";
 
 const syllabus = [
   { topic: "Measurement and Kinematics", desc: "Extends well beyond O-Level — projectile motion, relative velocity, and vector decomposition tested heavily in Paper 1." },
@@ -64,11 +64,26 @@ export default function ALevelCoursePage() {
     priceCurrency: "SGD"
   });
 
+  const faqSchema = getFAQSchema(faqs);
+  const breadcrumbSchema = getBreadcrumbSchema([
+    { name: "Home", url: "/" },
+    { name: "Courses", url: "/courses" },
+    { name: "A-Level H2 Physics", url: "/courses/a-level" },
+  ]);
+
   return (
     <main className="bg-slate-50 min-h-screen font-sans pb-20">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
 
       {/* Hero Section */}
@@ -109,9 +124,12 @@ export default function ALevelCoursePage() {
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-4xl md:text-6xl font-black text-slate-900 mb-6 tracking-tight relative"
+            className="text-3xl md:text-5xl font-black text-slate-900 mb-6 tracking-tight relative leading-tight"
           >
-            H2 Physics <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-600 to-indigo-600">Tuition</span>
+            A-Level H2 Physics Tuition in Singapore{" "}
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-600 to-indigo-600">
+              (9478 Syllabus | JC1 &amp; JC2)
+            </span>
             {/* Decorative Underline */}
             <svg className="absolute w-32 h-3 -bottom-2 left-1/2 -translate-x-1/2 text-cyan-400 opacity-50" viewBox="0 0 100 10" preserveAspectRatio="none">
                <path d="M0 5 Q 25 10 50 5 T 100 5" stroke="currentColor" strokeWidth="4" fill="none" />
@@ -225,6 +243,64 @@ export default function ALevelCoursePage() {
             >
               See Our Verified Testimonials <ArrowRight size={16} />
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* JC1/JC2 Topic Breakdown & Paper 3/4 Strategies */}
+      <section className="py-16 bg-white border-t border-slate-100">
+        <div className="container mx-auto px-4 md:px-8 max-w-5xl space-y-10">
+          <div className="space-y-3">
+            <h2 className="text-3xl font-black text-slate-900">JC1 &amp; JC2 H2 Physics (9478 / 9749) Topic Roadmap</h2>
+            <p className="text-slate-600 text-sm md:text-base leading-relaxed">
+              Our programme bridges the sharp jump from O-Level Physics to Junior College H2 Physics, integrating vector calculus intuition, experimental error analysis, and structured Paper 2/3/4 exam execution.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+              <span className="inline-block px-2.5 py-1 rounded bg-cyan-100 text-cyan-800 text-xs font-bold uppercase">JC1 Foundations</span>
+              <h3 className="text-xl font-black text-slate-900">Mechanics, Thermal &amp; Waves</h3>
+              <ul className="list-disc pl-5 space-y-1.5 text-sm text-slate-600">
+                <li>Measurement, Uncertainty Propagation &amp; Graphical Linearisation</li>
+                <li>Kinematics, Dynamics, Forces &amp; Equilibrium</li>
+                <li>Work, Energy, Power, Motion in a Circle &amp; Gravitational Fields</li>
+                <li>Temperature, Ideal Gases &amp; First Law of Thermodynamics</li>
+                <li>Simple Harmonic Oscillations, Wave Motion &amp; Superposition</li>
+              </ul>
+            </div>
+
+            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+              <span className="inline-block px-2.5 py-1 rounded bg-indigo-100 text-indigo-800 text-xs font-bold uppercase">JC2 Mastery</span>
+              <h3 className="text-xl font-black text-slate-900">Fields, Electromagnetism &amp; Modern Physics</h3>
+              <ul className="list-disc pl-5 space-y-1.5 text-sm text-slate-600">
+                <li>Electric Fields &amp; Analogies with Gravitational Fields</li>
+                <li>Current of Electricity, D.C. Circuits &amp; Potential Dividers</li>
+                <li>Electromagnetism, Electromagnetic Induction &amp; Alternating Current</li>
+                <li>Quantum Physics (Photoelectric Effect, Wave-Particle Duality, Line Spectra)</li>
+                <li>Nuclear Physics &amp; Binding Energy Calculations</li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="p-6 rounded-2xl bg-cyan-50/60 border border-cyan-200 space-y-3">
+              <h3 className="text-xl font-black text-slate-900">Paper 3 &amp; Paper 4 Practical Strategies</h3>
+              <p className="text-sm text-slate-700 leading-relaxed">
+                Many JC students lose easy marks in <strong>Paper 3 (Longer Structured Questions)</strong> by failing to link multi-topic concepts (such as combining Circular Motion with Magnetic Force), and in <strong>Paper 4 (Practical &amp; Planning)</strong> by overlooking control variables, percentage uncertainty checks, and linearised graph gradients. Mr. Chew drills exact Planning templates and error-analysis rules so students turn Paper 4 into a reliable distinction booster.
+              </p>
+            </div>
+
+            <div className="p-6 rounded-2xl bg-slate-900 text-white rounded-2xl p-6 space-y-3">
+              <h3 className="text-xl font-black text-white">JC Grade-Jump Case Studies</h3>
+              <p className="text-sm text-slate-300 leading-relaxed">
+                Students from <strong>RI, HCI, NJC, and Victoria JC</strong> have moved from U/S/E in JC1 Promos and JC2 Block Tests to <strong>A and B grades at the A-Levels</strong> by replacing blind equation hunting with first-principles conservation laws and qualitative sense-checking.
+              </p>
+              <div className="flex flex-wrap gap-3 pt-1 text-xs font-bold">
+                <Link href="/jc-h2-physics-tuition" className="text-cyan-300 hover:underline">JC H2 Tuition Details &rarr;</Link>
+                <Link href="/blog/h2-physics-year-1-revision-solved-paper" className="text-teal-300 hover:underline">H2 Year 1 Solved Paper PDF &rarr;</Link>
+              </div>
+            </div>
           </div>
         </div>
       </section>

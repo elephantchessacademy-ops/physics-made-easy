@@ -75,7 +75,7 @@ export interface PageSeoEntry {
 
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
   "/": {
-    title: "Physics Tuition Singapore [95% A/B] | Physics Made Easy",
+    title: "Physics Tuition Singapore [95% A/B] | Ex-MOE Scholar Mr. Chew",
     description: "95% A/B distinction track record. Ex-MOE scholar Mr. Chew coaches O-Level, A-Level H2 & IB Physics in Toa Payoh & Online. Book your trial lesson today!",
     keywords: [
       // High-frequency page terms confirmed by audit keyword scan & priority search intent
@@ -117,7 +117,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/courses/aeis-maths": {
-    title: "AEIS Maths Tuition Singapore [Govt School Entry] | Mr Chew",
+    title: "AEIS Maths Tuition Singapore [Primary & Secondary] | Free Trial",
     description: "Pass the Singapore AEIS exam on your first attempt. Structured MOE-aligned maths coaching for international students. Online & small group. Enrol today!",
     keywords: [
       "AEIS mathematics preparation",
@@ -144,7 +144,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/about": {
-    title: "About Mr. Chew Kok Mun | Ex-MOE Scholar & NTU Instructor",
+    title: "About Mr. Chew | Ex-MOE Scholar Physics Tutor Singapore",
     description: "Ex-MOE PSC Scholar, current NTU physics instructor & IB-certified M.Ed. educator. Discover Mr. Chew's 20-year track record transforming student physics grades.",
     keywords: [
       "Mr Chew Kok Mun physics tutor",
@@ -168,7 +168,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/courses": {
-    title: "Physics Tuition Courses Singapore [O-Level, JC, IB] | PME",
+    title: "Physics & AEIS Maths Courses Singapore | Physics Made Easy",
     description: "Compare O-Level, A-Level H2 & IB Physics tuition packages. Small groups (max 6) & 1-on-1 options in Toa Payoh & Online. View schedules & fees!",
     keywords: [
       "O level physics course singapore",
@@ -192,7 +192,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/curriculum": {
-    title: "Physics Curriculum & Syllabus Breakdown | O/A-Level & IB",
+    title: "Physics & Maths Curriculum Structure | O-Level, H2 & IB",
     description: "Explore topic-by-topic Physics roadmaps from foundations to exam mastery for O-Level, A-Level & IB. Concept-first milestones. Download syllabus guide!",
     keywords: [
       "physics curriculum singapore",
@@ -208,7 +208,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/multiple": {
-    title: "Multiple Intelligences Physics Method [95% A/B] | Mr Chew",
+    title: "Multiple Intelligences Physics Tuition Singapore | Mr. Chew",
     description: "Say goodbye to rote memorization. Learn how the Multiple Intelligences (MI) method delivers 95% A/B results for O-Level & IB Physics students. Discover how!",
     keywords: [
       "multiple intelligences tuition singapore",
@@ -223,7 +223,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/science": {
-    title: "Conceptual Physics Learning [Beyond Formulas] | Singapore",
+    title: "The Science of Learning Physics | Cognitive & Exam Mastery",
     description: "Build deep conceptual understanding in Physics so exam questions become intuitive, not memorised steps. Master answering techniques. Book your trial!",
     keywords: [
       "physics conceptual understanding",
@@ -238,7 +238,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/achievements": {
-    title: "Physics Tuition Track Record [95% A/B Grades] | Proof",
+    title: "Student Results & Distinctions [95% A/B] | Physics Made Easy",
     description: "Real student results: 95% O-Level A1/A2 distinctions and 100% IB HL Grade 7s. Read case studies and score improvements from RI, HCI & ACSI students!",
     keywords: [
       "physics tuition results singapore",
@@ -259,7 +259,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/gallery": {
-    title: "Classroom & Student Gallery | Physics Made Easy Toa Payoh",
+    title: "Classroom & Learning Gallery | Toa Payoh | Physics Made Easy",
     description: "Take a look inside Physics Made Easy classes, hands-on lab demonstrations, and student learning moments at our Toa Payoh centre and online sessions.",
     keywords: [
       "physics tuition centre photos",
@@ -273,7 +273,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/blog": {
-    title: "Physics Blog: Exam Answering Tips & Guides | Mr. Chew",
+    title: "Physics & Maths Exam Tips, Formula Guides & Study Blog | Mr. Chew",
     description: "Expert physics exam strategies, common misconception breakdowns & study hacks by ex-MOE scholar Mr. Chew for O-Level, H2 & IB students. Read latest tips!",
     keywords: [
       "physics blog singapore",
@@ -289,7 +289,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/study": {
-    title: "Free Physics Notes & Revision Guides [O/A-Level & IB]",
+    title: "Free O-Level, H2 & IB Physics Notes PDF [2026/2027] | Mr. Chew",
     description: "Download free summary formula sheets, tricky question breakdowns & revision notes curated by ex-MOE scholar Mr. Chew for O-Level, A-Level & IB students.",
     keywords: [
       "free physics notes singapore",
@@ -305,7 +305,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/contact": {
-    title: "Book a Physics Trial Lesson | Physics Made Easy Toa Payoh",
+    title: "Contact Physics Made Easy | Toa Payoh & Online Tuition",
     description: "Book a trial lesson with ex-MOE scholar Mr. Chew. Toa Payoh centre (near MRT) & live online classes. WhatsApp +65 9727 7419 for instant slot confirmation!",
     keywords: [
       "book physics tuition singapore",
@@ -320,7 +320,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/methodology": {
-    title: "Multiple Intelligences Physics Method [95% A/B] | Mr Chew",
+    title: "Our Teaching Methodology | Logic Over Memorisation | Physics Made Easy",
     description: "Say goodbye to rote memorization. Learn how the Multiple Intelligences (MI) method delivers 95% A/B results for O-Level & IB Physics students. Discover how!",
     keywords: [
       "physics teaching methodology singapore",
@@ -335,7 +335,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/testimonials": {
-    title: "Verified Physics Tuition Reviews [RI, HCI, ACSI] | PME",
+    title: "Parent & Student Reviews [4.9★] | Physics Made Easy Singapore",
     description: "Verified parent & student testimonials. See how RI, HCI, NJC & ACSI students jumped 3–5 grades to score A1 & Distinctions with Mr. Chew. Read reviews!",
     keywords: [
       "physics tuition reviews singapore",
@@ -351,7 +351,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/resources": {
-    title: "Free Physics Resources & Video Lessons | Physics Made Easy",
+    title: "Free Physics & Maths Revision Resources | Physics Made Easy",
     description: "Free video masterclasses, exam trend analysis & formula sheets for O-Level, H2 & IB Physics. Curated by ex-MOE scholar Mr. Chew. Access free material now!",
     keywords: [
       "free physics resources singapore",
@@ -367,7 +367,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/courses/o-level": {
-    title: "O-Level Physics Tuition Singapore [95% A1/A2] | Mr. Chew",
+    title: "O-Level Physics Tuition Singapore [95% A1/A2] | Free Trial",
     description: "Score A1/A2 in Pure & Combined Physics. Ex-MOE scholar Mr. Chew teaches concept-first exam mastery in Toa Payoh & Online. Small groups. Book a trial!",
     keywords: [
       "o level physics tuition singapore",
@@ -382,7 +382,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/courses/ib-physics": {
-    title: "IB Physics Tutor Singapore [Grade 7 & IA Help] | Mr. Chew",
+    title: "IB Physics Tutor Singapore [HL/SL Grade 7 & IA] | Mr. Chew",
     description: "95% Grade 7 HL track record. IB-certified M.Ed. & ex-MOE scholar Mr. Chew guides HL/SL syllabus, IA simulation & EE mentorship. Book your trial session!",
     keywords: [
       "ib physics tutor singapore",
@@ -398,7 +398,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/courses/a-level": {
-    title: "H2 Physics Tuition Singapore [A-Level JC] | Mr. Chew",
+    title: "A-Level H2 Physics Tuition Singapore [92% A/B] | JC1 & JC2",
     description: "Master JC H2 Physics concepts without memorization. Ex-MOE scholar Mr. Chew simplifies Quantum, EM & Fields with 80% A/B results. Book your trial!",
     keywords: [
       "h2 physics tuition singapore",
@@ -414,7 +414,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/courses/chess": {
-    title: "Chess Coaching Singapore [FIDE Certified] | Mr. Chew",
+    title: "Strategic Chess Coaching Singapore | Logic & Focus | Mr. Chew",
     description: "Learn tactical mastery & strategic thinking from FIDE instructor Mr. Chew. Tailored for kids & adults to build calculation skills. Book your trial class!",
     keywords: [
       "chess coaching singapore",
@@ -432,7 +432,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/courses/skills": {
-    title: "STEM & Quantum Skills Mentorship Singapore | Mr. Chew",
+    title: "21st-Century Study & Exam Skills Tuition Singapore | Mr. Chew",
     description: "Future-proof your career in Quantum, FinTech & AI. Mentorship by ex-MOE scholar Mr. Chew & industry mentor Peter Loh for secondary & JC students. Learn more!",
     keywords: [
       "stem skills mentorship",
@@ -448,7 +448,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/jc-h2-physics-tuition": {
-    title: "JC H2 Physics Tuition Singapore | JC1 & JC2 Small Groups",
+    title: "JC H2 Physics Tuition Singapore [92% A/B] | Mr. Chew",
     description: "Struggling with dynamics, waves or electricity? Small-group H2 Physics tuition for JC1 and JC2 in Singapore (Toa Payoh & Online). Clear concepts, exam skills, free trial.",
     keywords: [
       "jc h2 physics tuition",
@@ -475,7 +475,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/o-level-pure-physics-tuition": {
-    title: "O-Level Pure Physics Tuition Singapore | Sec 3 & Sec 4",
+    title: "O-Level Pure Physics Tuition Singapore [95% A1/A2] | Free Trial",
     description: "Turn O-Level Physics from confusing to scoring. Small-group Pure Physics tuition for Sec 3 and Sec 4 in Singapore (Toa Payoh & Online). Clear concepts, exam tips, free trial.",
     keywords: [
       "o level physics tuition",
@@ -502,7 +502,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/o-level-combined-science-tuition": {
-    title: "O-Level Combined Science Tuition (Physics) | Singapore",
+    title: "O-Level Combined Science (Physics) Tuition Singapore | Mr. Chew",
     description: "Combined Science Physics made clear. Small-group O-Level tuition in Singapore (Toa Payoh & Online) covering Physics concepts, calculations and exam technique. Free trial lesson.",
     keywords: [
       "combined science o level tuition",
@@ -524,7 +524,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/h1-physics-tuition": {
-    title: "H1 Physics Tuition Singapore | JC Physics Made Clear",
+    title: "H1 Physics Tuition Singapore [JC1 & JC2] | Ex-MOE Scholar",
     description: "Taking H1 Physics in JC? Small-group tuition that simplifies concepts and builds exam confidence in Singapore (Toa Payoh & Online). Book a free trial lesson today.",
     keywords: [
       "h1 physics tuition",
@@ -546,7 +546,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/ib-physics-tuition": {
-    title: "IB Physics Tuition Singapore | SL & HL Tutor",
+    title: "IB Physics Tuition Singapore [HL & SL Grade 7] | Free Trial",
     description: "IB Physics SL or HL tuition in Singapore. Clear explanations, past-paper practice and Internal Assessment guidance. Book a free trial lesson.",
     keywords: [
       "ib physics tuition",

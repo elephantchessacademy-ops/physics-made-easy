@@ -44,9 +44,9 @@ const AboutBanner: React.FC = () => {
         
         {/* Title */}
         <h1 className="text-3xl md:text-5xl font-black text-slate-900 mb-6 tracking-tight relative max-w-4xl leading-tight">
-          About Mr. Chew Kok Mun &mdash;{" "}
+          Meet Mr Chew:{" "}
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-600 to-indigo-600">
-            Ex-MOE Scholar &amp; Physics Specialist
+            Ex-MOE Physics Tutor in Singapore
           </span>
           {/* Decorative Underline */}
           <svg className="absolute w-32 h-3 -bottom-2 left-1/2 -translate-x-1/2 text-teal-400 opacity-50" viewBox="0 0 100 10" preserveAspectRatio="none">

@@ -101,7 +101,7 @@ export default function TermsOfService() {
                 Lessons are held at our registered physical premises and online via interactive video conferencing:
               </p>
               <ul className="list-disc pl-5 space-y-1 text-sm sm:text-base">
-                <li><strong>Main Centre:</strong> 185 Toa Payoh Central, Lift E, Blk, Toa Payoh Central, #02-342, Singapore 310185.</li>
+                <li><strong>Main Centre:</strong> 185 Toa Payoh Central, #02-342, Singapore 310185.</li>
                 <li><strong>Mid-week Annex:</strong> 186 Toa Payoh Central, Lobby H 02-430, Singapore 310186 (conducted on Wednesdays only).</li>
                 <li><strong>West Branch:</strong> Beauty World Shopping Centre, Upper Bukit Timah Road (serving Clementi & Bukit Timah).</li>
                 <li><strong>Satellite / Overflow Partner Studio:</strong> Braddell Studio, Near Braddell MRT (www.braddellstudio.sg; arranged for small-group sessions when existing venues are full).</li>
@@ -139,7 +139,7 @@ export default function TermsOfService() {
               <div className="space-y-2 text-sm text-slate-700">
                 <p className="flex items-start gap-2">
                   <MapPin size={16} className="text-teal-600 shrink-0 mt-0.5" />
-                  <span><strong>Address:</strong> 185 Toa Payoh Central, Lift E, Blk, Toa Payoh Central, #02-342, Singapore 310185</span>
+                  <span><strong>Address:</strong> 185 Toa Payoh Central, #02-342, Singapore 310185</span>
                 </p>
                 <p className="flex items-center gap-2">
                   <Phone size={16} className="text-teal-600 shrink-0" />

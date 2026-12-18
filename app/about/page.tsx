@@ -1,4 +1,5 @@
 import { buildMetadata } from "@/lib/seo";
+import { getFAQSchema, getBreadcrumbSchema, HOME_FAQS } from "@/config/seo-config";
 import AboutBanner from "@/components/ui/AboutBanner";
 
 export const metadata = buildMetadata("/about");
@@ -65,11 +66,25 @@ export default function AboutPage() {
     ]
   };
 
+  const faqSchema = getFAQSchema(HOME_FAQS);
+  const breadcrumbSchema = getBreadcrumbSchema([
+    { name: "Home", url: "/" },
+    { name: "About Mr. Chew", url: "/about" },
+  ]);
+
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 py-0">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <AboutBanner />
       <AboutSection />

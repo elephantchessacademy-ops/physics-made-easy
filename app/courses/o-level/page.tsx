@@ -52,7 +52,7 @@ const faqs = [
   },
   {
     question: "Is the tuition based at Toa Payoh or online?",
-    answer: "We are based at Toa Payoh Central — our main centre is located at 185 Toa Payoh Central, Lift E, Blk, Toa Payoh Central, #02-342, Singapore 310185, with lessons at 186 Toa Payoh Central, Lobby H 02-430 held on Wednesdays only. When existing venues are at capacity, small-group lessons are arranged at Braddell Studio (near Braddell MRT). Online synchronous lessons (live, interactive, not recorded) are also available for students who cannot commute. The teaching quality is identical."
+    answer: "We are based at Toa Payoh Central — our main centre is located at 185 Toa Payoh Central, #02-342, Singapore 310185, with lessons at 186 Toa Payoh Central, Lobby H 02-430 held on Wednesdays only. When existing venues are at capacity, small-group lessons are arranged at Braddell Studio (near Braddell MRT). Online synchronous lessons (live, interactive, not recorded) are also available for students who cannot commute. The teaching quality is identical."
   },
   {
     question: "How many students are in each class?",
@@ -215,7 +215,7 @@ export default function OLevelCoursePage() {
             <span className="text-xs font-bold text-slate-400 uppercase">Physical Location</span>
             <p className="text-base font-bold text-slate-900">Toa Payoh Central</p>
             <p className="text-slate-500 text-xs leading-relaxed">
-              Main Centre: 185 Toa Payoh Central, Lift E, Blk, Toa Payoh Central, #02-342, S(310185).<br />
+              Main Centre: 185 Toa Payoh Central, #02-342, S(310185).<br />
               (Wednesdays: 186 Toa Payoh Central, Lobby H 02-430; Overflow venue: Braddell Studio near Braddell MRT when existing venues are full).
             </p>
           </div>
@@ -339,7 +339,7 @@ export default function OLevelCoursePage() {
             <div className="p-6 rounded-2xl bg-teal-50/70 border border-teal-200 space-y-3">
               <h3 className="text-xl font-black text-slate-900">Toa Payoh MRT Directions &amp; Online Option</h3>
               <p className="text-sm text-slate-700 leading-relaxed">
-                Our main centre is at <strong>185 Toa Payoh Central, Lift E, Blk, Toa Payoh Central, #02-342, Singapore 310185</strong>—just a 3-minute sheltered walk from <strong>Toa Payoh MRT Station (NS19)</strong> via Exit B/C past the HDB Hub plaza. Wednesday sessions run at <strong>186 Toa Payoh Central, Lobby H #02-430</strong>, with overflow small-group classes at Braddell Studio (near Braddell MRT) and live interactive online lessons for students anywhere in Singapore.
+                Our main centre is at <strong>185 Toa Payoh Central, #02-342, Singapore 310185</strong>—just a 3-minute sheltered walk from <strong>Toa Payoh MRT Station (NS19)</strong> via Exit B/C past the HDB Hub plaza. Wednesday sessions run at <strong>186 Toa Payoh Central, Lobby H #02-430</strong>, with overflow small-group classes at Braddell Studio (near Braddell MRT) and live interactive online lessons for students anywhere in Singapore.
               </p>
               <div className="flex flex-wrap gap-3 pt-1 text-xs font-bold">
                 <Link href="/o-level-pure-physics-tuition" className="text-teal-800 hover:underline">Pure Physics Details &rarr;</Link>

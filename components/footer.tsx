@@ -159,7 +159,7 @@ export default function Footer() {
                 <div>
                   <p className="text-xs font-bold text-teal-400 uppercase tracking-wider">Main Centre (Toa Payoh)</p>
                   <p className="text-slate-400 group-hover:text-white transition-colors text-xs leading-relaxed mt-0.5">
-                    185 Toa Payoh Central, Lift E, Blk, Toa Payoh Central, #02-342, Singapore 310185
+                    185 Toa Payoh Central, #02-342, Singapore 310185
                   </p>
                 </div>
               </div>
@@ -225,7 +225,7 @@ export default function Footer() {
               {/* Email */}
               <div className="flex items-center gap-3 text-sm group">
                 <Mail className="w-5 h-5 text-teal-500 shrink-0" />
-                <a href="mailto:chewkm2001@yahoo.com" className="text-slate-400 group-hover:text-white transition-colors text-xs">chewkm2001@yahoo.com</a>
+                <a href="mailto:hello@makephysicseasy.com" className="text-slate-400 group-hover:text-white transition-colors text-xs">hello@makephysicseasy.com</a>
               </div>
             </div>
           </div>

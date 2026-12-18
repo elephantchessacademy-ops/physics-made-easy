@@ -29,7 +29,6 @@ export function buildMetadata(path: string): Metadata {
   const metadata: Metadata = {
     title: entry.title,
     description: entry.description,
-    keywords: entry.keywords,
     alternates: { canonical },
     openGraph: {
       title: entry.title,

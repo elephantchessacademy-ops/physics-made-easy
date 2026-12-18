@@ -62,17 +62,24 @@ const CoachCtaSection: React.FC = () => {
             </div>
 
             {/* CTA Buttons */}
-            <div className="flex flex-col sm:flex-row gap-4">
+            <div className="flex flex-wrap gap-3">
               <Link href="/contact" className="w-full sm:w-auto">
                 <button className="w-full group bg-slate-900 hover:bg-teal-600 text-white font-bold py-4 px-8 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg hover:shadow-teal-500/20 hover:-translate-y-1">
                   Book Free Trial
                   <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </button>
               </Link>
-              <Link href="/about" className="w-full sm:w-auto">
-                <button className="w-full bg-white border-2 border-slate-200 text-slate-700 font-bold py-4 px-8 rounded-xl hover:border-teal-500 hover:text-teal-700 transition-all">
-                  View Profile
-                </button>
+              <Link href="/courses/o-level" className="px-4 py-4 bg-white border border-slate-200 text-slate-700 font-bold text-sm rounded-xl hover:border-teal-500 hover:text-teal-700 transition-all">
+                O-Level Physics
+              </Link>
+              <Link href="/courses/a-level" className="px-4 py-4 bg-white border border-slate-200 text-slate-700 font-bold text-sm rounded-xl hover:border-teal-500 hover:text-teal-700 transition-all">
+                H2 Physics
+              </Link>
+              <Link href="/courses/ib-physics" className="px-4 py-4 bg-white border border-slate-200 text-slate-700 font-bold text-sm rounded-xl hover:border-teal-500 hover:text-teal-700 transition-all">
+                IB Physics
+              </Link>
+              <Link href="/achievements" className="px-4 py-4 bg-white border border-slate-200 text-slate-700 font-bold text-sm rounded-xl hover:border-teal-500 hover:text-teal-700 transition-all">
+                Achievements
               </Link>
             </div>
           </div>
@@ -81,8 +88,8 @@ const CoachCtaSection: React.FC = () => {
           <div className="w-full lg:w-2/5 relative min-h-[400px] lg:min-h-full bg-slate-100">
             {/* Main Image */}
             <img 
-              src="/certificate.jpg" 
-              alt="Mr. Chew Teaching" 
+              src="/mr-chew-teaching-certificate-physics.jpg" 
+              alt="Mr. Chew Ex-MOE Physics teaching credentials and certificate" 
               className="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all duration-500"
             />
             

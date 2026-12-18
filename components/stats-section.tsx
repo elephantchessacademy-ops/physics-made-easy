@@ -105,23 +105,18 @@ export default function FaqSection() {
                 </div>
               </button>
               
-              {/* Answer Content */}
-              <AnimatePresence>
-                {openIndex === index && (
-                  <motion.div 
-                    initial={{ height: 0, opacity: 0 }}
-                    animate={{ height: "auto", opacity: 1 }}
-                    exit={{ height: 0, opacity: 0 }}
-                    transition={{ duration: 0.3, ease: "easeInOut" }}
-                  >
-                    <div className="px-6 pb-6 pl-[4.5rem] pr-8">
-                      <p className="text-slate-600 leading-relaxed">
-                        {item.answer}
-                      </p>
-                    </div>
-                  </motion.div>
-                )}
-              </AnimatePresence>
+              {/* Answer Content — always rendered in server HTML for SEO */}
+              <div
+                className={`overflow-hidden transition-all duration-300 ${
+                  openIndex === index ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
+                }`}
+              >
+                <div className="px-6 pb-6 pl-[4.5rem] pr-8">
+                  <p className="text-slate-600 leading-relaxed">
+                    {item.answer}
+                  </p>
+                </div>
+              </div>
             </motion.div>
           ))}
         </div>

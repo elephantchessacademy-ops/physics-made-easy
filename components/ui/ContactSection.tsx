@@ -33,7 +33,7 @@ const ContactSection: React.FC = () => {
     "telephone": "+6597277419",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "185 Toa Payoh Central, Lift E, Blk, Toa Payoh Central, #02-342",
+      "streetAddress": "185 Toa Payoh Central, #02-342",
       "addressLocality": "Toa Payoh",
       "postalCode": "310185",
       "addressCountry": "SG"
@@ -124,13 +124,13 @@ const ContactSection: React.FC = () => {
                      </a>
 
                      {/* Email */}
-                     <a href="mailto:chewkm2001@yahoo.com" className="flex items-center gap-5 group cursor-pointer">
+                     <a href="mailto:hello@makephysicseasy.com" className="flex items-center gap-5 group cursor-pointer">
                         <div className="w-12 h-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center shrink-0 group-hover:bg-indigo-500 transition-all">
                            <Mail className="w-5 h-5 text-indigo-400 group-hover:text-white" />
                         </div>
                         <div>
                            <p className="text-[10px] font-black text-slate-500 uppercase tracking-widest mb-0.5">Email Enquiries</p>
-                           <p className="text-sm font-bold group-hover:text-indigo-400 transition-colors break-all">chewkm2001@yahoo.com</p>
+                           <p className="text-sm font-bold group-hover:text-indigo-400 transition-colors break-all">hello@makephysicseasy.com</p>
                         </div>
                      </a>
 

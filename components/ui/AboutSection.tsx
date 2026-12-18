@@ -1,6 +1,7 @@
 "use client";
 
 import React from 'react';
+import Link from 'next/link';
 import { 
   Trophy, 
   CheckCircle2, 
@@ -32,8 +33,8 @@ const AboutSection: React.FC = () => {
               {/* Main Image (Physics Class / Mr Chew) */}
               <div className="absolute top-0 left-0 w-[75%] h-[65%] z-10">
                 <img 
-                  src="student1.webp" 
-                  alt="Physics tutoring session"
+                  src="/mr-chew-moe-physics-tutor-toa-payoh.webp" 
+                  alt="Mr. Chew teaching O-Level and H2 Physics in Toa Payoh"
                   className="w-full h-full object-cover rounded-[2rem] shadow-2xl shadow-slate-200"
                 />
               </div>
@@ -75,21 +76,48 @@ const AboutSection: React.FC = () => {
             </div>
 
             {/* Heading */}
-            <h2 className="text-3xl md:text-5xl font-extrabold text-slate-900 mb-6 leading-[1.15]">
-              Where Science Meets <br />
+            <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900 mb-6 leading-[1.15]">
+              Proven Teaching Methodology &amp;{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-600 to-indigo-600">
-                Strategic Thinking.
+                Track Record
               </span>
             </h2>
 
             {/* Description Text */}
-            <div className="space-y-6 text-slate-600 text-lg leading-relaxed mb-6">
+            <div className="space-y-5 text-slate-600 text-base md:text-lg leading-relaxed mb-6">
               <p>
-                Founded by <strong className="text-slate-900">Mr. Cornelius Chew</strong> (Ex-MOE PSC Scholar), we are not just another tuition center. Currently teaching first-year undergraduate Physics at <strong className="text-slate-900">Nanyang Technological University (NTU)</strong> and pursuing a Master&apos;s in Education (M.Ed.) from the <strong className="text-slate-900">University of the People (USA) certified by the International Baccalaureate (IB)</strong> in Geneva, Switzerland, Mr. Chew fuses the academic rigor of higher-level Physics with the strategic discipline of International Chess.
+                <strong className="text-slate-900">Mr. Chew Kok Mun (also known as Cornelius Chew)</strong> is an Ex-MOE Scholar and NIE-trained Physics educator with over 20 years of teaching experience in Singapore. He is currently pursuing his Master of Education (M.Ed. candidate, University of the People) and specialises in helping O-Level, A-Level H2, IB, and IGCSE students master Physics through logic and conceptual understanding rather than rote memorisation.
               </p>
               <p>
-                Using the <strong className="text-slate-900">Multiple Intelligences (MI)</strong> theory, we customize learning to fit your child&apos;s unique cognitive profile—whether they are &ldquo;Number Smart,&rdquo; &ldquo;Picture Smart,&rdquo; or &ldquo;People Smart.&rdquo;
+                Instead of forcing students to memorise dozens of disconnected formulas, Mr. Chew applies <strong className="text-slate-900">Howard Gardner&apos;s Multiple Intelligences Theory</strong> to break down complex Physics concepts into intuitive, step-by-step reasoning across Pure Physics (6091), H2 Physics (9478), and IB Physics (HL &amp; SL).
               </p>
+            </div>
+
+            {/* Toa Payoh Centre & Contextual Links */}
+            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3 mb-6">
+              <h2 className="text-xl font-extrabold text-slate-900">
+                Toa Payoh Tuition Centre &amp; Online Classes
+              </h2>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                Lessons are conducted in small, focused groups at our main centre (<strong>185 Toa Payoh Central, #02-342, Singapore 310185</strong>) as well as live online.
+              </p>
+              <div className="flex flex-wrap gap-3 text-xs font-bold">
+                <Link href="/courses/o-level" className="text-teal-700 hover:underline">O-Level Physics Tuition &rarr;</Link>
+                <Link href="/courses/a-level" className="text-indigo-700 hover:underline">A-Level H2 Physics Tuition &rarr;</Link>
+                <Link href="/courses/ib-physics" className="text-cyan-700 hover:underline">IB Physics Tuition &rarr;</Link>
+                <Link href="/achievements" className="text-slate-700 hover:underline">Student Achievements &rarr;</Link>
+              </div>
+            </div>
+
+            {/* Book a Free Trial CTA */}
+            <div className="p-5 rounded-2xl bg-teal-50/70 border border-teal-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-8">
+              <div>
+                <h2 className="text-lg font-extrabold text-slate-900">Book a Free Trial Lesson</h2>
+                <p className="text-xs text-slate-600 mt-0.5">See how logic-first Physics coaching works with Mr. Chew today.</p>
+              </div>
+              <Link href="/contact" className="px-5 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-bold shrink-0 transition-colors">
+                Book Trial &rarr;
+              </Link>
             </div>
 
             {/* Mission Statement Box */}
@@ -130,8 +158,8 @@ const AboutSection: React.FC = () => {
                     {/* Placeholder for Mr Chew's image */}
                     <div className="w-16 h-16 rounded-full bg-slate-200 overflow-hidden border-2 border-white shadow-md ring-1 ring-slate-200">
                         <img 
-                            src="/image.png" 
-                            alt="Mr Chew"
+                            src="/mr-chew-physics-specialist-portrait.png" 
+                            alt="Mr. Chew Kok Mun, Ex-MOE Physics Tutor in Singapore"
                             className="w-full h-full object-cover"
                         />
                     </div>

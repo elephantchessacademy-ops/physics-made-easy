@@ -144,8 +144,8 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   },
 
   "/about": {
-    title: "About Mr. Chew | Ex-MOE Scholar Physics Tutor Singapore",
-    description: "Ex-MOE PSC Scholar, current NTU physics instructor & IB-certified M.Ed. educator. Discover Mr. Chew's 20-year track record transforming student physics grades.",
+    title: "About Mr Chew | Ex-MOE Physics Tutor Singapore | Physics Made Easy",
+    description: "Meet Mr. Chew Kok Mun (Cornelius Chew), Ex-MOE Scholar & NIE-trained Physics tutor in Toa Payoh & online. 20+ years teaching O-Level, A-Level H2, IB & IGCSE Physics.",
     keywords: [
       "Mr Chew Kok Mun physics tutor",
       "NTU physics tutor singapore",
@@ -720,17 +720,10 @@ export const ORGANIZATION_SCHEMA: Record<string, unknown> = {
   priceRange: "$$",
   currenciesAccepted: "SGD",
   paymentAccepted: "Cash, Bank Transfer",
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "4.9",
-    reviewCount: "48",
-    bestRating: "5",
-    worstRating: "1",
-  },
   // Matches the page address shown on the website
   address: {
     "@type": "PostalAddress",
-    streetAddress: "185 Toa Payoh Central, Lift E, Blk, Toa Payoh Central, #02-342",
+    streetAddress: "185 Toa Payoh Central, #02-342",
     addressLocality: "Toa Payoh",
     addressRegion: "Singapore",
     postalCode: "310185",
@@ -977,7 +970,7 @@ export function getCourseSchema(course: {
   },
   address: { 
           "@type": "PostalAddress",
-          streetAddress: "185 Toa Payoh Central, Lift E, Blk, Toa Payoh Central, #02-342",
+          streetAddress: "185 Toa Payoh Central, #02-342",
           addressLocality: "Singapore",
           postalCode: "310185",
           addressCountry: "SG",
@@ -1186,7 +1179,7 @@ export const HOME_FAQS = [
   {
     question: "Where are classes held? Do you offer online tuition?",
     answer:
-      "In-person classes run at our Toa Payoh Central main centre at 185 Toa Payoh Central, Lift E, Blk, Toa Payoh Central, #02-342, Singapore 310185. We also conduct lessons at 186 Toa Payoh Central, Lobby H 02-430, Singapore 310186 on Wednesdays only, and at our West Branch (Beauty World Shopping Centre). When existing venues are at full capacity, lessons are arranged at our partner venue Braddell Studio (near Braddell MRT, accessible from Toa Payoh & Bishan). We also offer online lessons for students who prefer learning from home or are based overseas — same structured curriculum and feedback.",
+      "In-person classes run at our Toa Payoh Central main centre at 185 Toa Payoh Central, #02-342, Singapore 310185. We also conduct lessons at 186 Toa Payoh Central, Lobby H 02-430, Singapore 310186 on Wednesdays only, and at our West Branch (Beauty World Shopping Centre). When existing venues are at full capacity, lessons are arranged at our partner venue Braddell Studio (near Braddell MRT, accessible from Toa Payoh & Bishan). We also offer online lessons for students who prefer learning from home or are based overseas — same structured curriculum and feedback.",
   },
   {
     question: "How does chess coaching help with Physics?",
@@ -1207,7 +1200,7 @@ export const HOME_FAQS = [
   {
     question: "Is Physics Made Easy located near an MRT station?",
     answer:
-      "Yes, our main centre is at 185 Toa Payoh Central, Lift E, Blk, Toa Payoh Central, #02-342, Singapore 310185, and lessons at 186 Toa Payoh Central, Lobby H 02-430, Singapore 310186 (Wednesdays only) are both just a short walk from Toa Payoh MRT station on the North-South Line.",
+      "Yes, our main centre is at 185 Toa Payoh Central, #02-342, Singapore 310185, and lessons at 186 Toa Payoh Central, Lobby H 02-430, Singapore 310186 (Wednesdays only) are both just a short walk from Toa Payoh MRT station on the North-South Line.",
   },
   // Added: addresses the chess + physics brand differentiator in search
   {
@@ -1258,7 +1251,7 @@ The academy has a 5-year track record of academic transformation, with 95% of O-
 ## Key Facts
 
 - **Tutor**: Mr. Chew Kok Mun (Undergraduate Physics Instructor at NTU, M.Ed. candidate [IB-Certified, Geneva], Ex-MOE PSC scholar, FIDE chess instructor, MSc Heriot-Watt University)
-- **Location**: Main Centre: 185 Toa Payoh Central, Lift E, Blk, Toa Payoh Central, #02-342, Singapore 310185 (Wednesday lessons: 186 Toa Payoh Central, Lobby H 02-430, Singapore 310186 — Wednesdays only; West Branch at Beauty World Shopping Centre; Satellite overflow studio at Braddell Studio near Braddell MRT when existing venues are full)
+- **Location**: Main Centre: 185 Toa Payoh Central, #02-342, Singapore 310185 (Wednesday lessons: 186 Toa Payoh Central, Lobby H 02-430, Singapore 310186 — Wednesdays only; West Branch at Beauty World Shopping Centre; Satellite overflow studio at Braddell Studio near Braddell MRT when existing venues are full)
 - **Near**: Toa Payoh MRT (North-South Line)
 - **Online**: Yes — same curriculum and feedback as in-person
 - **Syllabuses**: GCE O-Level, A-Level H2, IB HL/SL, IP, IGCSE Physics

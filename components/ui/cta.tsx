@@ -22,7 +22,7 @@ const locations = [
     title: "Toa Payoh Central (Main Centre)",
     subtitle: "Main Flagship Studio",
     description: "Our main flagship physics & chess studio equipped with interactive experiment kits, demonstration setups, and multi-intelligence resources.",
-    address: "185 Toa Payoh Central, Lift E, Blk, Toa Payoh Central, #02-342, Singapore 310185",
+    address: "185 Toa Payoh Central, #02-342, Singapore 310185",
     landmark: "Lift E (#02-342) · Next to Toa Payoh MRT",
     phone: "+65 9727 7419",
     whatsappHref: "https://wa.me/6597277419?text=Hello!%20I'm%20interested%20in%20Physics/Chess%20classes%20at%20Toa%20Payoh%20Central%20Main%20Centre.",
@@ -276,7 +276,7 @@ const VisitCampusCTA: React.FC = () => {
             </div>
             <div className="text-xs">
               <p className="font-bold text-slate-900">Main Centre (Blk 185)</p>
-              <p className="text-slate-500 mt-0.5">185 Toa Payoh Central, Lift E, Blk, Toa Payoh Central, #02-342, S(310185)</p>
+              <p className="text-slate-500 mt-0.5">185 Toa Payoh Central, #02-342, S(310185)</p>
               <p className="text-slate-400 mt-1">
                 <span className="font-semibold text-slate-600">WhatsApp / Call:</span> <a href="tel:+6597277419" className="text-teal-600 font-bold hover:underline">+65 9727 7419</a>
               </p>

@@ -1137,11 +1137,11 @@ export const STATIC_BLOG_POSTS: StaticBlogPost[] = [
     content: `
 <div className="space-y-8">
   <p className="text-lg text-slate-700 leading-relaxed font-normal">
-    Physics is the backbone of modern STEM—the only school subject that systematically teaches measurement, modelling, and how physical laws govern technology. Yet across high schools and universities worldwide, Physics remains one of the least popular and most feared science subjects, with steep first-year university dropout rates in technical degrees.
+    Physics plays a central role in STEM education, systematically introducing measurement, modelling, and how physical laws underpin modern technology. However, educators in many settings have observed that students often find Physics abstract and difficult to connect with everyday life—contributing to uneven preparation and early attrition in technical university programmes.
   </p>
 
   <p className="text-slate-700 leading-relaxed">
-    Why does this happen, and which specific topics trip students up? In a comprehensive multi-year study published in the <em>International Journal of Innovation in Science and Mathematics Education</em> (2024), <strong>Renata Holubova</strong> (Palacký University, Czech Republic) examined 59 high-school Physics curricula, interviewed 31 Physics teachers, and surveyed 235 first-year university students and 14 instructors through the Erasmus+ <strong>Bridge2Teach</strong> project. Her findings pinpoint exactly where the breakdown occurs—and how to fix it.
+    To understand which topics create bottlenecks in one national context, a multi-year study published in the <em>International Journal of Innovation in Science and Mathematics Education</em> (2024) by <strong>Renata Holubova</strong> (Palacký University, Czech Republic) analysed 59 Czech high-school Physics curricula, interviewed 31 Physics teachers, and gathered feedback from 235 first-year university students and 14 instructors through the Erasmus+ <strong>Bridge2Teach</strong> project (with partner universities across Central Europe). Rather than claiming a universal law for all students worldwide, the study offers valuable research-based observations on where conceptual and mathematical gaps appeared in the institutions examined.
   </p>
 
   <!-- STUDY SNAPSHOT CARD -->
@@ -1177,10 +1177,10 @@ export const STATIC_BLOG_POSTS: StaticBlogPost[] = [
   <!-- SECTION 1 -->
   <div className="space-y-4">
     <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight border-b pb-3">
-      1. The “Critical Places” Where Physics Students Consistently Fail
+      1. Reported “Critical Places” in the Studied High-School Curricula
     </h2>
     <p className="text-slate-700 leading-relaxed">
-      When Holubova asked 31 experienced Physics teachers to review 80 curriculum topics—separating difficulties that arise <em>without</em> mathematics from those that arise <em>when mathematics is applied</em>—clear failure hotspots emerged. Notice that these are not obscure university topics; they are core secondary and pre-university concepts:
+      When Holubova asked the 31 participating Czech Physics teachers to review 80 curriculum topics—separating difficulties that arise <em>without</em> mathematics from those that arise <em>when mathematics is applied</em>—several recurring “critical places” were reported in their classrooms:
     </p>
 
     <div className="grid grid-cols-1 md:grid-cols-2 gap-5 my-6">
@@ -1221,23 +1221,23 @@ export const STATIC_BLOG_POSTS: StaticBlogPost[] = [
   <!-- SECTION 2 -->
   <div className="space-y-4">
     <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight border-b pb-3">
-      2. The Real Culprit Behind the High-School-to-University Gap
+      2. Observations on the High-School-to-University Transition
     </h2>
     <p className="text-slate-700 leading-relaxed">
-      In the second phase of the study, Holubova examined university bridging courses across Czech universities. Students enter first-year STEM programmes with wildly uneven Physics backgrounds—some schools even drop Physics in the final year before university entrance.
+      In the second phase of the study, Holubova examined bridging courses across Czech universities. In that system, students often enter first-year STEM programmes with uneven Physics backgrounds—especially where secondary schools do not teach Physics in the final year before the <em>matura</em> exam.
     </p>
 
     <div className="p-6 bg-slate-900 text-white rounded-2xl border border-slate-800 space-y-3 my-6">
       <span className="inline-block px-2.5 py-1 bg-teal-500/20 text-teal-300 text-xs font-bold rounded uppercase tracking-wider">
-        Key Insight from 235 First-Year Students
+        Feedback from 235 Participating First-Year Students
       </span>
       <p className="text-base sm:text-lg font-medium text-teal-100 leading-relaxed m-0">
-        Students reported that simply repeating high-school science lectures was unnecessary. Their #1 obstacle was <strong>mathematics—specifically, understanding the Physics behind mathematical equations</strong>.
+        Respondents indicated that simply repeating high-school science courses was less helpful than targeted support in <strong>mathematics—particularly understanding the Physics behind mathematical problems</strong>.
       </p>
     </div>
 
     <p className="text-slate-700 leading-relaxed">
-      When students browse first-semester university notes, they rarely fail because they cannot differentiate or solve a quadratic equation in isolation. They fail because they cannot connect algebraic symbols, graphs, and functions back to physical reality. While bridging courses help close this gap, provision across universities was found to be inconsistent.
+      Based on student feedback and course evaluations, difficulties frequently centred not on isolated arithmetic, but on connecting algebraic expressions, graphs, and functions to physical meaning. At the same time, bridging-course provision across the surveyed Czech universities varied considerably.
     </p>
   </div>
 
@@ -1264,24 +1264,52 @@ export const STATIC_BLOG_POSTS: StaticBlogPost[] = [
   <!-- SECTION 4: LIMITATIONS -->
   <div className="space-y-4">
     <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight border-b pb-3">
-      4. Context &amp; Research Limitations
+      4. Scope &amp; Research Limitations
     </h2>
     <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
-      Holubova’s curriculum analysis, teacher interviews, and Bridge2Teach bridging-course evaluations were conducted within the Czech Republic (alongside European partner universities). Because school structures and university admission rules differ internationally, specific curriculum gaps may vary across education systems—even though the core challenge of linking mathematics to physical intuition is universal.
+      It is important to read these findings in context: Holubova’s curriculum analysis, teacher interviews, and Bridge2Teach evaluations reflect specific Czech high schools, teacher cohorts, and participating European universities—not a worldwide survey of all Physics students. Because syllabi, examination formats, and university entry requirements differ significantly from country to country, the exact difficulty profile may not generalise directly to other education systems.
     </p>
   </div>
 
   <!-- SECTION 5: SINGAPORE TAKEAWAY -->
   <div className="space-y-4">
     <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight border-b pb-3">
-      5. What This Means for Singapore O-Level, JC H2 &amp; IB Physics Students
+      5. Practical Takeaways for Singapore O-Level, JC H2 &amp; IB Physics Students
     </h2>
     <p className="text-slate-700 leading-relaxed">
-      In Singapore, students experience this exact “bridging shock” twice: first when jumping from Lower Secondary Science to <strong>O-Level Pure Physics (6091)</strong>, and again when stepping up to <strong>JC H2 Physics (9478)</strong> or <strong>IB HL Physics</strong>—where vectors, graphs, electromagnetism, thermal physics, and calculus-style reasoning suddenly dominate.
+      While Singapore’s O-Level (6091), JC H2 (9478), and IB curricula are structured differently from the Czech system, the pedagogical observations from this study still offer useful food for thought. Topics such as vectors, kinematics graphs, electromagnetism, thermal transfer, and interpreting the physical meaning behind equations are common transition points where students benefit from stronger links between mathematics, visual models, and real-world applications.
     </p>
+    <div className="p-6 bg-teal-50/70 border-l-4 border-teal-600 rounded-r-2xl my-4">
+      <p className="text-base sm:text-lg font-bold text-slate-900 italic m-0">
+        &ldquo;Physics is not primarily a subject of memorising formulas. It is a subject of understanding relationships between physical phenomena, mathematical representations, and logical reasoning.&rdquo;
+      </p>
+    </div>
+
     <p className="text-slate-700 leading-relaxed">
-      At Physics Made Easy, <strong>Mr. Chew Kok Mun</strong> (Ex-MOE PSC Scholar &amp; NTU Physics instructor) solves this directly by uniting mathematical fluency with physical visualization—so students never treat formulas as blind plug-and-chug recipes.
+      At Physics Made Easy, <strong>Mr. Chew Kok Mun</strong> (Ex-MOE PSC Scholar &amp; NTU Physics instructor) builds every lesson around this identity—integrating mathematical reasoning with conceptual visualization so students see why an equation applies rather than treating formulas as memorised templates.
     </p>
+
+    <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 space-y-3 my-6">
+      <h3 className="text-lg font-black text-slate-900 m-0">Related Articles &amp; Tuition Programmes</h3>
+      <ul className="list-disc pl-5 space-y-2 text-sm sm:text-base text-slate-700 m-0">
+        <li>
+          <a href="/blog/scientific-epistemological-beliefs-self-efficacy-physics">
+            Scientific Epistemological Beliefs and Self-Efficacy in Physics
+          </a> &mdash; explores how students&apos; beliefs about the source and justification of scientific knowledge build confidence in Physics.
+        </li>
+        <li>
+          <a href="/blog/physics-and-mathematics-instead-of-coding-in-the-ai-era">
+            Physics and Mathematics Instead of Coding in the AI Era
+          </a> &mdash; extends this discussion on why deep mathematical reasoning remains essential.
+        </li>
+        <li>
+          <a href="/courses/o-level">O-Level Physics Course (6091)</a> &mdash; connects conceptual and practical reasoning directly to our Sec 3 &amp; Sec 4 tuition.
+        </li>
+        <li>
+          <a href="/courses/a-level">A-Level H2 Physics Course (9478)</a> &mdash; supports JC1 &amp; JC2 students transitioning into more demanding mathematical applications.
+        </li>
+      </ul>
+    </div>
 
     <p className="text-xs text-slate-500 pt-2">
       <strong>Reference:</strong> Holubova, R. (2024). Teaching Physics at High Schools and University – Key Problems. <em>International Journal of Innovation in Science and Mathematics Education</em>, 31(4), 49–64.

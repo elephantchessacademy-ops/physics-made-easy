@@ -656,6 +656,19 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     twitter: { card: "summary_large_image", image: "/images/physics-classroom-environment.jpg" },
   },
 
+  "/blog/high-school-university-physics-key-problems-bridging": {
+    title: "High School & University Physics: Key Problems & Bridging",
+    description: "Insights from Holubova (2024): why students struggle with magnetism, fluids, heat transfer & graphs—and how bridging the maths gap fixes Physics learning.",
+    canonical: "https://www.makephysicseasy.com/blog/high-school-university-physics-key-problems-bridging",
+    ogImage: "/images/high-school-university-physics-bridge.svg",
+    og: {
+      title: "Why Students Struggle in High School & University Physics (Holubova, 2024)",
+      description: "Findings from 59 school curricula, 31 teachers, and 235 university students on critical Physics topics and bridging courses.",
+      image: "/images/high-school-university-physics-bridge.svg",
+    },
+    twitter: { card: "summary_large_image", image: "/images/high-school-university-physics-bridge.svg" },
+  },
+
   "/terms": {
     title: "Terms of Service | Physics Made Easy",
     description:
@@ -1252,6 +1265,7 @@ export const CRAWL_RULES = {
     "/blog/epistemological-considerations-in-teaching-physics",
     "/blog/scientific-epistemological-beliefs-self-efficacy-physics",
     "/blog/physics-classroom-learning-environment-perception-achievement",
+    "/blog/high-school-university-physics-key-problems-bridging",
   ],
   disallow: [
     "/admin",
@@ -1315,4 +1329,5 @@ export const SITEMAP_STATIC_PAGES: Array<{
   { path: "/blog/epistemological-considerations-in-teaching-physics", changeFrequency: "weekly", priority: 0.8 },
   { path: "/blog/scientific-epistemological-beliefs-self-efficacy-physics", changeFrequency: "weekly", priority: 0.8 },
   { path: "/blog/physics-classroom-learning-environment-perception-achievement", changeFrequency: "weekly", priority: 0.8 },
+  { path: "/blog/high-school-university-physics-key-problems-bridging", changeFrequency: "weekly", priority: 0.8 },
 ];

@@ -256,6 +256,7 @@ html {
    BLOG POST CONTENT & TABLE STYLING
    ========================================================================== */
 
+@layer base {
 .blog-content {
   color: #334155;
   font-size: 1.125rem;
@@ -487,7 +488,7 @@ html {
 }
 
 /* Links */
-.blog-content a {
+.blog-content a:not([class*="bg-"]) {
   color: #0d9488;
   font-weight: 600;
   text-decoration: underline;
@@ -496,7 +497,7 @@ html {
   transition: all 0.2s ease;
 }
 
-.blog-content a:hover {
+.blog-content a:not([class*="bg-"]):hover {
   color: #0f766e;
   text-decoration-color: #0d9488;
 }
@@ -507,5 +508,6 @@ html {
   border-top: 2px solid #f1f5f9;
   margin-top: 2.5rem;
   margin-bottom: 2.5rem;
+}
 }
 

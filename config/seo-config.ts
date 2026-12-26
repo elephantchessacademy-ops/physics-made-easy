@@ -660,13 +660,13 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     title: "High School & University Physics: Key Problems & Bridging",
     description: "Insights from Holubova (2024): why students struggle with magnetism, fluids, heat transfer & graphs—and how bridging the maths gap fixes Physics learning.",
     canonical: "https://www.makephysicseasy.com/blog/high-school-university-physics-key-problems-bridging",
-    ogImage: "/images/high-school-university-physics-bridge.svg",
+    ogImage: "/images/high-school-university-physics-bridge.jpg",
     og: {
       title: "Why Students Struggle in High School & University Physics (Holubova, 2024)",
       description: "Findings from 59 school curricula, 31 teachers, and 235 university students on critical Physics topics and bridging courses.",
-      image: "/images/high-school-university-physics-bridge.svg",
+      image: "/images/high-school-university-physics-bridge.jpg",
     },
-    twitter: { card: "summary_large_image", image: "/images/high-school-university-physics-bridge.svg" },
+    twitter: { card: "summary_large_image", image: "/images/high-school-university-physics-bridge.jpg" },
   },
 
   "/terms": {

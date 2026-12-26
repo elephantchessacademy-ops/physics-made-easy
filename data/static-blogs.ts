@@ -1131,7 +1131,7 @@ export const STATIC_BLOG_POSTS: StaticBlogPost[] = [
     excerpt: "Drawing on 59 high-school curricula, 31 Physics teacher interviews, and 235 university students, Renata Holubova (2024) identifies the exact topics where students fail—and why mathematical fluency and real-world labs bridge the gap.",
     category: "Physics Education Research",
     readTime: "10 min read",
-    image: "/images/high-school-university-physics-bridge.svg",
+    image: "/images/high-school-university-physics-bridge.jpg",
     featured: true,
     date: "2026-12-26T00:00:00.000Z",
     content: `

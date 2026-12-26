@@ -7,10 +7,12 @@ interface BlogPostContentProps {
 export default function BlogPostContent({ content }: BlogPostContentProps) {
   if (!content) return null;
 
-  const processedHtml = content.replace(
-    /(<table[\s\S]*?<\/table>)/gi,
-    '<div class="table-wrapper">$1</div>'
-  );
+  const processedHtml = content
+    .replace(/\bclassName=/g, 'class=')
+    .replace(
+      /(<table[\s\S]*?<\/table>)/gi,
+      '<div class="table-wrapper">$1</div>'
+    );
 
   return (
     <div

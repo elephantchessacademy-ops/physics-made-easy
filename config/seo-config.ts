@@ -669,6 +669,19 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     twitter: { card: "summary_large_image", image: "/images/high-school-university-physics-bridge.jpg" },
   },
 
+  "/blog/high-school-students-physics-mindset-self-efficacy-relationships": {
+    title: "High School Physics: Mindset, Self-Efficacy & Support",
+    description: "Explore how epistemological beliefs, self-efficacy, teacher-student mentorship, and mathematical reasoning shape high school Physics achievement.",
+    canonical: "https://www.makephysicseasy.com/blog/high-school-students-physics-mindset-self-efficacy-relationships",
+    ogImage: "/images/high-school-physics-relationships-achievement.jpg",
+    og: {
+      title: "What Really Drives High School Physics Achievement?",
+      description: "How mindset, confidence, classroom support, and mathematical reasoning interact to drive Physics success.",
+      image: "/images/high-school-physics-relationships-achievement.jpg",
+    },
+    twitter: { card: "summary_large_image", image: "/images/high-school-physics-relationships-achievement.jpg" },
+  },
+
   "/terms": {
     title: "Terms of Service | Physics Made Easy",
     description:
@@ -1266,6 +1279,7 @@ export const CRAWL_RULES = {
     "/blog/scientific-epistemological-beliefs-self-efficacy-physics",
     "/blog/physics-classroom-learning-environment-perception-achievement",
     "/blog/high-school-university-physics-key-problems-bridging",
+    "/blog/high-school-students-physics-mindset-self-efficacy-relationships",
   ],
   disallow: [
     "/admin",
@@ -1330,4 +1344,5 @@ export const SITEMAP_STATIC_PAGES: Array<{
   { path: "/blog/scientific-epistemological-beliefs-self-efficacy-physics", changeFrequency: "weekly", priority: 0.8 },
   { path: "/blog/physics-classroom-learning-environment-perception-achievement", changeFrequency: "weekly", priority: 0.8 },
   { path: "/blog/high-school-university-physics-key-problems-bridging", changeFrequency: "weekly", priority: 0.8 },
+  { path: "/blog/high-school-students-physics-mindset-self-efficacy-relationships", changeFrequency: "weekly", priority: 0.8 },
 ];

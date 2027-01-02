@@ -1349,5 +1349,147 @@ export const STATIC_BLOG_POSTS: StaticBlogPost[] = [
   </div>
 </div>
 `
+  },
+  {
+    id: 9906,
+    title: "What Really Drives High School Physics Achievement? The Relationships Between Mindset, Confidence, Support & Maths",
+    slug: "high-school-students-physics-mindset-self-efficacy-relationships",
+    excerpt: "High school Physics performance is rarely about raw intelligence alone. Explore how students' beliefs about knowledge, self-efficacy, teacher-student relationships, and mathematical reasoning interact to determine Physics success.",
+    category: "Physics Education Research",
+    readTime: "8 min read",
+    image: "/images/high-school-physics-relationships-achievement.jpg",
+    featured: true,
+    date: "2027-01-03T00:00:00.000Z",
+    content: `
+<div class="space-y-8">
+  <p class="text-lg text-slate-700 leading-relaxed font-normal">
+    Why do two high school students with similar study hours—and similar marks in other subjects—often end up with completely different outcomes in Physics? Physics education research consistently shows that academic achievement is not determined by memorisation speed alone. Instead, it emerges from a web of <strong>interconnected relationships</strong> between how a student thinks about knowledge, how confident they feel, how they relate to teachers and peers, and how fluently they connect mathematics to physical reality.
+  </p>
+
+  <!-- OVERVIEW CARD -->
+  <div class="my-8 p-6 sm:p-8 bg-gradient-to-br from-slate-900 via-slate-800 to-teal-950 rounded-2xl border border-teal-500/30 text-white shadow-xl space-y-4">
+    <span class="inline-block px-3 py-1 bg-teal-500/20 text-teal-300 border border-teal-400/40 rounded-full text-xs font-bold uppercase tracking-wider">
+      Core Learning Framework
+    </span>
+    <h3 class="text-xl sm:text-2xl font-black text-white m-0">
+      Four Interlocking Drivers of High School Physics Performance
+    </h3>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-2 text-xs sm:text-sm">
+      <div class="bg-white/5 p-3.5 rounded-xl border border-white/10">
+        <div class="text-teal-300 font-bold uppercase text-xs">1. Epistemic Beliefs</div>
+        <div class="text-slate-200 mt-1">Seeing Physics as connected logic rather than isolated formulas.</div>
+      </div>
+      <div class="bg-white/5 p-3.5 rounded-xl border border-white/10">
+        <div class="text-teal-300 font-bold uppercase text-xs">2. Self-Efficacy</div>
+        <div class="text-slate-200 mt-1">Confidence to tackle unfamiliar, multi-step exam problems.</div>
+      </div>
+      <div class="bg-white/5 p-3.5 rounded-xl border border-white/10">
+        <div class="text-teal-300 font-bold uppercase text-xs">3. Classroom Support</div>
+        <div class="text-slate-200 mt-1">Encouraging mentorship and safe peer discussion that lower anxiety.</div>
+      </div>
+      <div class="bg-white/5 p-3.5 rounded-xl border border-white/10">
+        <div class="text-teal-300 font-bold uppercase text-xs">4. Maths Integration</div>
+        <div class="text-slate-200 mt-1">Translating graphs, vectors, and equations into physical meaning.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 1 -->
+  <div class="space-y-4">
+    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight border-b pb-3">
+      1. Epistemological Beliefs &amp; Self-Efficacy: The Confidence Loop
+    </h2>
+    <p class="text-slate-700 leading-relaxed">
+      A student&apos;s <strong>epistemological beliefs</strong>—their assumptions about where scientific knowledge comes from and how it is justified—quietly govern how they study. When students view Physics as a rigid list of formulas handed down by authority, any unfamiliar exam question feels like a memory test they are bound to fail.
+    </p>
+    <p class="text-slate-700 leading-relaxed">
+      By contrast, when students learn to derive relationships from first principles and justify answers using physical evidence, their <strong>self-efficacy</strong> (confidence in their ability to solve Physics problems) rises. Higher self-efficacy encourages students to attempt harder questions, persist through mistakes, and develop a more positive attitude toward the subject.
+    </p>
+  </div>
+
+  <!-- SECTION 2 -->
+  <div class="space-y-4">
+    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight border-b pb-3">
+      2. Teacher-Student &amp; Peer Relationships Shape Physics Identity
+    </h2>
+    <p class="text-slate-700 leading-relaxed">
+      Emotions and social dynamics matter deeply in technical subjects. Research on classroom climate highlights two key relational effects:
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-5 my-4">
+      <div class="p-5 bg-slate-50 border border-slate-200 rounded-2xl space-y-2">
+        <h3 class="text-lg font-bold text-teal-800 m-0">Supportive Mentorship Lowers Anxiety</h3>
+        <p class="text-sm text-slate-600 m-0 leading-relaxed">
+          When a teacher welcomes questions and treats wrong answers as diagnostic stepping stones rather than failures, student anxiety drops and conceptual curiosity grows—helping learners build a stronger &ldquo;Physics identity.&rdquo;
+        </p>
+      </div>
+      <div class="p-5 bg-slate-50 border border-slate-200 rounded-2xl space-y-2">
+        <h3 class="text-lg font-bold text-indigo-800 m-0">Constructive Peer Norms</h3>
+        <p class="text-sm text-slate-600 m-0 leading-relaxed">
+          In small, focused study groups, discussing how a diagram works or debating why a force acts in a particular direction reinforces active reasoning far better than silent, passive note-copying.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 3 -->
+  <div class="space-y-4">
+    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight border-b pb-3">
+      3. Connecting Mathematical Fluency to Physical Phenomena
+    </h2>
+    <p class="text-slate-700 leading-relaxed">
+      Physics is not primarily a subject of memorising formulas; it is a subject of understanding relationships between physical phenomena, mathematical representations, and logical reasoning. Many high school students know how to rearrange algebra in Mathematics class yet freeze when the same equation appears inside a Physics problem—because they have not been trained to read what the gradient, area, or proportionality means physically.
+    </p>
+    <p class="text-slate-700 leading-relaxed">
+      Once students practise translating between words, free-body or circuit diagrams, graphs, and equations, Physics stops feeling like guesswork and starts feeling predictable and logical.
+    </p>
+  </div>
+
+  <!-- SECTION 4: APPLICATION TO SINGAPORE STUDENTS -->
+  <div class="space-y-4">
+    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight border-b pb-3">
+      4. Putting All Four Relationships Together at Physics Made Easy
+    </h2>
+    <p class="text-slate-700 leading-relaxed">
+      At Physics Made Easy, <strong>Mr. Chew Kok Mun</strong> (Ex-MOE PSC Scholar &amp; NIE-trained educator) designs small-group lessons in Toa Payoh and Live Online around these exact pillars—building conceptual logic first, encouraging fearless questioning, and guiding O-Level, A-Level H2, and IB students step by step toward exam mastery.
+    </p>
+
+    <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 space-y-3 my-4">
+      <h3 class="text-lg font-black text-slate-900 m-0">Explore Related Articles &amp; Programmes</h3>
+      <ul class="list-disc pl-5 space-y-2 text-sm sm:text-base text-slate-700 m-0">
+        <li><a href="/blog/scientific-epistemological-beliefs-self-efficacy-physics">Why Confidence in Physics Starts with How Students View Knowledge</a></li>
+        <li><a href="/blog/physics-classroom-learning-environment-perception-achievement">How Classroom Environment &amp; Perceptions Shape Physics Achievement</a></li>
+        <li><a href="/courses/o-level">O-Level Pure &amp; Combined Physics Tuition (6091)</a></li>
+        <li><a href="/courses/a-level">A-Level H2 Physics Tuition (9478)</a> &amp; <a href="/courses/ib-physics">IB Physics (HL/SL)</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- CALL TO ACTION BOX -->
+  <div class="mt-12 p-8 bg-gradient-to-r from-teal-900 to-slate-900 rounded-3xl text-white shadow-2xl space-y-6">
+    <div class="max-w-2xl">
+      <h3 class="text-2xl sm:text-3xl font-black text-white">Build Confidence &amp; Conceptual Clarity in Physics</h3>
+      <p class="text-slate-300 text-sm sm:text-base mt-2">
+        Book a trial lesson with Mr. Chew in Toa Payoh or Live Online to experience logic-first Physics coaching tailored to your child&apos;s learning style.
+      </p>
+    </div>
+    <div class="flex flex-wrap gap-4 pt-2">
+      <a 
+        href="/contact" 
+        class="px-6 py-3.5 bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold rounded-xl text-sm transition-all shadow-lg shadow-teal-500/30"
+      >
+        Book a Trial Lesson
+      </a>
+      <a 
+        href="https://wa.me/6597277419" 
+        target="_blank"
+        rel="noopener noreferrer"
+        class="px-6 py-3.5 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold rounded-xl text-sm transition-all"
+      >
+        WhatsApp Mr. Chew (+65 9727 7419)
+      </a>
+    </div>
+  </div>
+</div>
+`
   }
 ];
